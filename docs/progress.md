@@ -21,3 +21,11 @@
 - Not tested: a real play-through, sound, a real disk change to disk 3 (message seen; endings run with a combined test disk), branches to chapters 12, 13 and 15, 16, disk 4 on screen
   (black in this emulator, in the original too), Neko Project, a real PC-98.
 - Next: the user's review; then repo name, README, patch and release when the user says so.
+
+## 2026-12-26 More tests (the user is trying the game by hand in work/play)
+- Seen: branches 11->12, 11->13, 13->15, 13->16 (forced wins, counter 662E set by hand); MODE table in English, same as the Japanese. MOVE: button pressed, but no move seen completed.
+- Seen: real change to disk 3 in DOSBox-X (menu Drive > B > Swap disk, then click), ending plays, then the game asks for disk 2 and returns to the title.
+- Seen: Neko Project 21/W: opening, title, planning screen, story and battle scenes of chapters 3, 4, 11, 12, 15, request for disk 3 (self-clicking test disks; no hand-played battle).
+- Sound: all 25 music files (.MLO) are byte-identical to the original; not listened to, not compared by ear.
+- Rare battle messages: not seen on screen; the build refuses any that is longer than the Japanese.
+- Next: the user's impressions; then README, patch, release when the user says so. Repo name: macross-rememberme-pc98-en.

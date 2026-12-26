@@ -66,4 +66,8 @@ All Japanese [proved]. The zip one folder up labelled "EN" holds exactly the sam
 - Disk 4 = system set-up (INST.EXE copies COMMAND.COM) and a music demo (OUT.EXE, DATA.A), not a hard disk installer of the game as first thought. Its two FATs already differ in the original.
 - Test helpers: tools/tourdisk.py (test disk that plays the campaign by itself from any chapter), tools/alltexts.py (all scenes in a row), emu.py steps watch, tour, tap, hold.
   Fast-forward: CONF="cpu|turbo=true;cpu|cycles=fixed 90000"; use tap instead of click then. Jumping to a chapter in a new game leaves the squads unloaded (a divide error followed once).
-  The emulator's swap-disk key does not arrive on the hidden desktop [open].
+  The emulator's swap-disk key does not arrive on the hidden desktop; use the step "menu:B/Swap disk" with CONF="sdl|showmenu=true" [proved].
+- Neko Project 21/W: private copy in captures/np21w, tools/np21.py (from Gatchman PC-98). No mouse there on the hidden desktop: tools/selfclick.py makes a disk that clicks by itself.
+  INI="s_NOWAIT=true" = fast-forward. SND=4 = sound board 86.
+- _mouse_get holds a segment word at 0A28:0237 that DOS adjusts at load time: never put code there.
+- Fast-forward start of a new game: click:320:345, then look; tap is sometimes missed at the title menu.

@@ -3,7 +3,7 @@
   python -X utf8 tools/emu.py NAME start IMAGE      start the computer from copies of the disks: IMAGE (disk 1, e.g. work/disk1.img, work/trial.img) in drive A, disk 2 (English one
                                                     if IMAGE is en1.img) in drive B; stays running: start it in the background. Copies: captures/runs/NAME; "start same" goes on with them (saves!)
   python -X utf8 tools/emu.py NAME do STEP [STEP ...]   steps for the running game
-Steps: wait:S | shot:NAME | every:S:N:NAME (N pictures, S seconds apart) | watch:S:NAME:X0:Y0:X1:Y1[:HEX] (film up to S seconds, one picture per text; ends when byte HEX changes) | click[:X:Y] | tap[:X:Y] (short click, for fast-forward runs: a long one counts as several) | rclick[:X:Y] | move:X:Y | swap (disk 2 <-> disk 3 in drive B) | tour:S:NAME:DT (S seconds: a picture of every screen that stands still, then a click) | hold:S (right button down: the game skips its pauses) | peek:HEX:N, poke:HEX:HEXBYTES (data segment) | stop
+Steps: wait:S | shot:NAME | every:S:N:NAME (N pictures, S seconds apart) | watch:S:NAME:X0:Y0:X1:Y1[:HEX] (film up to S seconds, one picture per text; ends when byte HEX changes) | click[:X:Y] | tap[:X:Y] (short click, for fast-forward runs: a long one counts as several) | rclick[:X:Y] | move:X:Y | swap (disk 2 <-> disk 3 in drive B) | menu:TEXT (an entry of the emulator's own menu) | tour:S:NAME:DT (S seconds: a picture of every screen that stands still, then a click) | hold:S (right button down: the game skips its pauses) | peek:HEX:N, poke:HEX:HEXBYTES (data segment) | stop
 Pictures: captures/runs/NAME/*.png.
 DOSBox-X passes the mouse on only while it holds the real one, which must not happen here. So the first mouse step rewrites the game's own "ask the mouse driver"
 routine (_mouse_get) in the running copy's memory: it then answers with our position and buttons. The game's files are not touched; the arrow on the screen does not move.
@@ -121,6 +121,7 @@ class Emu:
             self.mouse()
             if k != 'move': time.sleep(.1); self.mouse(2 if k == 'rclick' else 1); time.sleep(.02 if k == 'tap' else .15); self.mouse(); time.sleep(.2)
         elif k == 'swap': self.post(0x100, 0x78, 0x430001); time.sleep(.1); self.post(0x101, 0x78, 0xC0430001)
+        elif k == 'menu': say = self.menu(':'.join(v))
         elif k == 'tour':
             end = time.time() + float(v[0]); n = same = 0; old = None; i = None
             while time.time() < end and self.p.poll() is None:
@@ -134,6 +135,21 @@ class Emu:
         elif k == 'poke': assert self.find(); self.write(self.prog + DS + int(v[0], 16), bytes.fromhex(v[1]))
         else: raise ValueError('unknown step ' + st)
         return say
+    def menu(self, text):
+        """chooses the entry of the emulator's own window menu whose path contains the text (needs CONF="sdl|showmenu=true"); without a text: lists all entries"""
+        def f():
+            user32.GetMenu.restype = user32.GetSubMenu.restype = ctypes.c_void_p; r = []
+            def go(m, path):
+                for i in range(user32.GetMenuItemCount(ctypes.c_void_p(m))):
+                    t = ctypes.create_unicode_buffer(200); user32.GetMenuStringW(ctypes.c_void_p(m), i, t, 200, 0x400); p = path + '/' + t.value.split('\t')[0]; q = user32.GetSubMenu(ctypes.c_void_p(m), i)
+                    if q: go(q, p)
+                    else: r.append((p, user32.GetMenuItemID(ctypes.c_void_p(m), i)))
+            m = user32.GetMenu(ctypes.c_void_p(self.hwnd))
+            if m: go(m, '')
+            return r
+        r = hd.on_desktop(f)
+        if not text: return '\n'.join(f'{p} = {i}' for p, i in r)
+        p, i = next(x for x in r if text.lower() in x[0].lower()); self.post(0x111, i); return p
     def stop(self):
         if self.p.poll() is None: self.post(0x10)
         if self.p.wait(5) is None: print('had to force the emulator to stop'); self.p.terminate(); self.p.wait(5)
