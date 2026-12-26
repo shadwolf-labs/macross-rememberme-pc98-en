@@ -1,5 +1,6 @@
 # Texts inside MAC.EXE: address in the data segment (hex) <tab> English. It must fit in the original's length; the rest is filled with spaces. %s %2d ... stay as they are.
 # table of unit sizes and orders, 4 letters each
+6538	 Sqn
 653d	 Sqn
 6542	 Flt
 6547	 Co.
@@ -42,6 +43,7 @@
 68e9	Its Transformation complete,
 690e	the Macross destroyed the enemy ship.
 # landing and launching
+6af6	ARMD-01
 6b01	ARMD-02
 6b0c	SDF Hangar
 6b17	SDF Base

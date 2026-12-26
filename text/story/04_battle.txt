@@ -1,15 +1,15 @@
-# Scenes in battle. Box: 24 letters x 3 lines, longer texts go on in a second box by themselves.
+# Scenes in battle. Box: 22 letters x 3 lines (a 23rd touches the frame), longer texts go on in a second box by themselves.
 =SC0100
-1 Delta 1 to ARMD-01. All Valkyrie squadrons, stand by for launch.
+1 Delta 1 to ARMD-01. All Valkyries, stand by for launch.
 2 All right. Skull Squadron, launch!
 3 Vermilion Platoon, roger! Let's go, Max!
 4 Roger!
 5 No worries. You've got me with you! Gahahaha!
 6 Oh, brother... Is he serious?
-7 To all leaders: your target has passed point E. Stand by, class 1 weapons.
+7 All leaders: target is past point E. Stand by, class 1 weapons.
 8 You! Don't touch the instruments! Sit still!
 9 That's easy to say, but the enemy...!
-10 Just drift and you'll be picked up! Civilians, do as you're told!
+10 Drift and we'll pick you up! Civilians, follow orders!
 =SC0101
 1 Bridge! Skull 11 just left us. Seen him?
 2 He ran off alone and got mixed up with the escort!
@@ -98,7 +98,7 @@
 9 ......
 10 Still not happy?
 11 "A weak ally is worse than a strong enemy," they say.
-12 There'll be more pilots like him. We're running short of people.
+12 We'll see more pilots like him. We're running out of people.
 =SC0300
 1 This is Brown Squadron. Standing by.
 2 We have a rookie. I'm changing positions and formation.
@@ -156,7 +156,7 @@
 3 A large object is drifting on the same orbit.
 4 Could that be the cause of all this?
 5 Have it checked, quickly!
-6 Delta 1 to Skull 1. Please check the object at these coordinates!
+6 Delta 1 to Skull 1. Check the object at these coordinates!
 =SC0501
 1 The enemy is about to fire its main gun!
 2 Tch! We almost had them!
@@ -191,7 +191,7 @@
 9 Boy, is she mad.
 10 Well, most of us were out "eating".
 11 Let's make up for it!
-12 All units! There's noise, so monitors off once you see the enemy!
+12 All units! Noise! Once you see the enemy, monitors off!
 13 Monitors?
 14 Ah, I get it.
 =SC0601
@@ -231,7 +231,7 @@
 11 Be careful. Your target is the enemy ship's engines.
 =SC0701
 1 AAAAH!!
-2 Damn! They've got Lieutenant Hayase! Max, Kakizaki, come on!
+2 Damn! They've got Lt. Hayase! Max, Kakizaki, come on!
 3 Lieutenant Ichijyo! Forget me and return to the Macross!
 4 Giichi! Report this to the Macross!
 5 I will! You'd better come back!
@@ -250,7 +250,7 @@
 18 You're my escort? How did you ever make platoon leader!
 19 Because you went on such a crazy recon mission!
 =SC0800
-1 Our first big battleship. Hit it hard and blow a hole in it!
+1 Our first battleship. Hit it hard and blow a hole in it!
 2 Roger!
 3 Wh-what is it now!
 4 Enemy ship, sir. The Micronians' ship!
@@ -266,7 +266,7 @@
 1 Giichi!
 2 Hey, Roy. So you made it out.
 3 I owe you one.
-4 This is a "strike team". As if I'd come to rescue the likes of you!
+4 This is a "strike team". I'd never come to rescue you!
 5 Leader! Enemy attack!
 6 What!
 7 GAAAAH!
@@ -286,7 +286,7 @@
 4 Good. Begin the operation! Start the gravity mines!
 5 Let's go, boys! Time for some payback!
 6 Enemies! Range only 6000!
-7 What! A trap! Emergency lift-off! We can't fight on the ground!
+7 What! A trap! Lift off! We can't fight on the ground!
 8 We're... not lifting off!
 9 Gravity control is working normally.
 10 Don't tell me it's a trap, like at Jupiter...!
@@ -312,7 +312,7 @@
 =SC0902
 1 Delta 1 to Skull 1.
 2 This is Skull 1.
-3 Please rescue Captain Hayase. She's somewhere in the Mars base.
+3 Please rescue Captain Hayase. She's in the Mars base.
 4 What! But the enemy's between us and the base...
 5 That's why I'm asking you. Good luck.
 6 Roger...
@@ -327,7 +327,7 @@
 2 3000 meters... We can't touch it.
 3 There is just one way.
 4 I... blow up the base?
-5 If the base's reactor blows, it should destroy the machine below.
+5 If its reactor blows, it should destroy the machine below.
 6 Understood...
 =SC1000
 1 Enemy fighters. Range 15,000. ...Where's the captain?
@@ -360,7 +360,7 @@
 2 "Use the last resort. Wipe out the Macross and all its crew."
 3 Did you send his lordship those records?
 4 Yes, sir.
-5 ...So be it. All ships, prepare to attack! Destroy the Macross!
+5 ...So be it. All ships, attack! Destroy the Macross!
 6 The enemy fleet is moving!
 7 No way! At a time like this?
 8 Sound the alarm, quick!
@@ -485,7 +485,7 @@
 4 How's the battle going?
 5 It'll get better. Thanks to Minmay.
 =SC1501
-1 This is Skull 1. Entering the core of the enemy fortress now!
+1 Skull 1 here. Entering the core of their fortress now!
 =SC1502
 1 What!?
 2 What is this?
@@ -501,7 +501,7 @@
 12 Our target is the enemy flagship!
 13 Here we gooo!!
 14 To all who hear the song of Lynn Minmay...
-15 We have one enemy only. Defeat Golg Boddole Zer! Win back culture!
+15 We have one enemy: Golg Boddole Zer! Win back our culture!
 16 Nrrrgh... Curse you, Britai!
 =SC1503
 1 All guns, fire!
@@ -523,7 +523,7 @@
 14 Skull 1 to Delta 1. How's the plan going?
 15 Still setting up. Please hold the line!
 =SC1601
-1 This is Skull 1. Entering the core of the enemy fortress now!
+1 Skull 1 here. Entering the core of their fortress now!
 =SC1602
 1 Delta 1 to Skull 1. The operation begins!
 2 Roger!
@@ -557,7 +557,7 @@
 6 ......!
 7 W-we are grateful!
 8 To all who hear the song of the Macross...
-9 We have one enemy only. Defeat Golg Boddole Zer! Win back culture!
+9 We have one enemy: Golg Boddole Zer! Win back our culture!
 10 Nrrrgh...
 11 ......!
 12 Keep on playing! Bridge, what is it! Is something wrong!?
@@ -569,7 +569,7 @@
 1 Skull Squadron, launching now!
 2 Roger. Hikaru, your plan has been approved.
 3 Thank you, Misa.
-4 We'll start right away. Till then, keep their mobile weapons out!
+4 We'll start at once. Till then, keep their machines out!
 5 Skull 1, roger!
 6 Delta 1 to Brown 1 on the catapult. Stand by for launch.
 7 Ready when you are!

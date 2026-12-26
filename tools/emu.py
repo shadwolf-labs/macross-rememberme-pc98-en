@@ -3,7 +3,7 @@
   python -X utf8 tools/emu.py NAME start IMAGE      start the computer from copies of the disks: IMAGE (disk 1, e.g. work/disk1.img, work/trial.img) in drive A, disk 2 (English one
                                                     if IMAGE is en1.img) in drive B; stays running: start it in the background. Copies: captures/runs/NAME; "start same" goes on with them (saves!)
   python -X utf8 tools/emu.py NAME do STEP [STEP ...]   steps for the running game
-Steps: wait:S | shot:NAME | every:S:N:NAME (N pictures, S seconds apart) | watch:S:NAME:X0:Y0:X1:Y1[:HEX] (film up to S seconds, one picture per text; ends when byte HEX changes) | click[:X:Y] | rclick[:X:Y] | move:X:Y | peek:HEX:N, poke:HEX:HEXBYTES (data segment) | stop
+Steps: wait:S | shot:NAME | every:S:N:NAME (N pictures, S seconds apart) | watch:S:NAME:X0:Y0:X1:Y1[:HEX] (film up to S seconds, one picture per text; ends when byte HEX changes) | click[:X:Y] | rclick[:X:Y] | move:X:Y | hold:S (right button down: the game skips its pauses) | peek:HEX:N, poke:HEX:HEXBYTES (data segment) | stop
 Pictures: captures/runs/NAME/*.png.
 DOSBox-X passes the mouse on only while it holds the real one, which must not happen here. So the first mouse step rewrites the game's own "ask the mouse driver"
 routine (_mouse_get) in the running copy's memory: it then answers with our position and buttons. The game's files are not touched; the arrow on the screen does not move.
@@ -119,6 +119,7 @@ class Emu:
             if v: self.xy = int(v[0]), int(v[1])
             self.mouse()
             if k != 'move': time.sleep(.1); self.mouse(2 if k == 'rclick' else 1); time.sleep(.15); self.mouse(); time.sleep(.2)
+        elif k == 'hold': self.mouse(2); time.sleep(float(v[0])); self.mouse()
         elif k == 'peek': assert self.find(); say = self.read(self.prog + DS + int(v[0], 16), int(v[1])).hex(' ')
         elif k == 'poke': assert self.find(); self.write(self.prog + DS + int(v[0], 16), bytes.fromhex(v[1]))
         else: raise ValueError('unknown step ' + st)

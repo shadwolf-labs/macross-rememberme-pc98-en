@@ -33,7 +33,7 @@ def speeches(l):
     return out
 def scene(name, en, nm):
     l = open(os.path.join(MCS, name), 'rb').read().decode('cp932'); tail = '\x1a' if '\x1a' in l else ''; l = l.split('\x1a')[0].split('\r\n')
-    big = name[:2] in ('SO', 'VV'); at, w = (4, 48) if big else (2, 24); out = []; k = 0; cut = 0
+    big = name[:2] in ('SO', 'VV'); at, w = (4, 48) if big else (2, 22); out = []; k = 0; cut = 0
     for b in speeches(l):
         if len(b) == 1: out += b; continue
         k += 1; q = b[0].split(); who = nm[b[1].strip('\u3000 ')]; t = wrap(en[k], w); assert len(who) <= w, who
