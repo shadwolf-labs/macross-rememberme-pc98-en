@@ -1,0 +1,292 @@
+# Story scenes, chapters 1 to 9
+=VV01
+1 ...Fold complete. Our current position is... the orbit of Pluto?
+2 Impossible! We were supposed to come out in orbit around Mars!
+3 Many small unidentified craft approaching in formation! Range 8000!
+4 Launch all fighters. Prepare to intercept!
+5 All Valkyrie squadrons, scramble! Please launch at once!
+6 As soon as we find their mother ship, we attack with the main gun. Check all sections, on the double! Begin the transformation!
+7 This is our first battle in outer space. Stay sharp, all of you!
+8 Roger! Max, Kakizaki, let's go!
+9 Leader, Corporal Olivier's plane is at four o'clock.
+10 Strange. He crashed on the deck of the Macross, back on Earth... Number four! Who are you!?
+11 ...Ugh... Huh? Where am I...? Wh-what is this? Don't tell me I got thrown out into space!?
+=VV02
+1 ...Ow, ow, ow. Oh, great. I crashed right into it. Wait... Huh...?
+2 ...Wh-who's there? Oh! You... You saved me, didn't you?
+3 Y-yes! I'm, um, Hikaru Ichijyo of the UN Forces. Second lieutenant. Are you all right?
+4 Thank you for saving me. I'm Lynn Minmay.
+5 Wh-what? The singer? The r-real one? It's so dark, I can hardly see.
+6 How rude! Of course I'm real. Say, Lieutenant, do you know where we are?
+7 Um, could I have your autograph? I'm a huge fan.
+8 I did not expect that ship to have such firepower.
+9 But was there any point to that form it took when it fired? It seems entirely useless to me.
+10 I don't know. In any case, we had better keep our ships away from it. Continue to scout and attack with battle pods.
+11 Number four has been brought aboard.
+12 Unbelievable. An amateur, taking on the enemy just like that!
+13 It's not as easy as in the arcade, is it?
+14 Of course it isn't, you idiot!
+15 Captain, another enemy formation. Range 23,000. No sign of their mother ship at present.
+16 Send the fighters out to intercept them again.
+17 Leader, we have orders to launch.
+18 When we've barely been resupplied? You must be joking!
+19 I'm serious, Leader.
+20 All right, all right. The UN Wars were nothing compared to this mess.
+21 Um... What about me?
+22 You're still here? Get to the civilian block!
+23 Can't I come along?
+24 WHAT!?
+25 Huh?
+26 Is everyone here?
+27 They still haven't found Hikaru, sir...
+28 Can't be helped. You lead the platoon. Knowing him, he's safe and sound somewhere.
+29 It looks like we fell all the way down to the engine section.
+30 Isn't there a way out?
+31 I'll have a look around.
+32 Hello? Is anybody there?
+33 ...I guess not. How about over there?
+34 It's a dead end, I think.
+35 Can't we use the plane?
+36 No chance. ...It's broken.
+37 Hee hee. Well, that suits me fine... I'm so sick of being busy all the time!
+38 Huh?
+39 I mean, now I can finally take a break.
+=VV03
+1 You disobeyed orders, but since you saved Miss Minmay, the PR section has asked us to let it go.
+2 ......
+3 However, if you ever disobey orders again, you will not get off so lightly. Is that clear?
+4 ...Yes, ma'am.
+5 Dismissed.
+6 Tch. And that's supposed to be a woman?
+7 Here already, are you...
+8 I'm looking forward to serving with you, sir.
+9 Dee, take care of the paperwork for him.
+10 ...As you wish.
+11 Thanks for the other day.
+12 Hmph. Now that you're in my unit, I'm going to take real good care of you.
+13 I'm honored.
+14 Skipper, there's a phone call for you. Someone from your family.
+15 Huh? No way... Okay, I'll take it.
+16 ...Hikaru?
+17 Mi...!
+18 I want to see you. I'm in Central Park right now...
+19 Oh, uh, o-okay! I'll be right there. Bye.
+20 What's wrong, Skipper?
+21 Oh, well, seems someone in the family is ill. Take over for me.
+22 Sure, no problem.
+23 Hm? What's up with Hikaru?
+24 His family called. He said it was urgent.
+25 ...That's odd. Does he even have a family?
+26 What in the world is going on inside that ship?
+27 That ship... It seems to be called the "Macross". But the reports so far and the things we recovered are beyond our understanding.
+28 As for that planet, perhaps we had better wait and see?
+29 Yes. But keep gathering information on the Macross. We'll need it for any operation to come.
+30 ...Minmay?
+31 ...You recognized me? And I thought I was in disguise...
+32 Is it okay for you to do this?
+33 Don't you like being with me?
+34 ...Huh?
+35 ...I've had enough. Of the life I'm living.
+36 ......
+37 Then what do you say we go wild tonight!
+38 Defold reaction! One o'clock. Range 20,000!
+39 They fold in right before our eyes! The enemy is persistent. Prepare to intercept at once! Begin the transformation!
+40 All Valkyrie squadrons, all Destroid squadrons, scramble! Please launch immediately!
+41 Oh...! Sorry, it's a scramble. I have to get back to base... I'm sorry, Minmay.
+42 No, don't worry about it. Take care of yourself out there.
+43 I will... Well, see you.
+44 Bye-bye. See you again!
+=VV04
+1 Well, we pulled through again.
+2 For how much longer? Our numbers keep going down.
+3 Don't be so gloomy. The new recruits are fighting well, and the Macross is in one piece.
+4 Your men are all good pilots. Especially that one, Ichijyo, was it?
+5 He was a flyer to begin with. Never cared for fighting, though. And you've got that... Kei, is it?
+6 Kei Izuchi. Now he's a real rookie. Not even a fledgling yet. I wonder how long he'll last...
+7 You say that, but you have high hopes for him. Don't you?
+8 Who knows...
+9 Hello, welcome... K-Kei?
+10 ...It's been a while.
+11 W-wait here a minute. My shift's almost over.
+12 Sorry to keep you waiting! I'm so glad. You were outside the Macross, so when we got thrown into space, I thought you'd died...
+13 I really did...
+14 Don't cry. ...I'm alive, see? I got mixed up in some military facility back then. Before I knew it, I was on board.
+15 I... I was so scared... All by myself...
+16 So what are you doing now, Kei?
+17 I joined the military. I'm a fighter pilot.
+18 Whaaat? You, Kei!? Seriously?
+19 ...I can hardly believe it myself. It just kind of happened.
+20 I never noticed in high school. Who knew you liked fighting so much?
+21 Cut it out. It's not like that. Listen, I have to get back. See you again soon.
+22 Wait! ...Will you come again?
+23 Yeah. I promise.
+24 The main fleet asks us to send in Kamjin 03350...
+25 Him? Very well. Give the order to attack.
+26 But, sir, Kamjin 03350's record shows he does as much damage to our side as to the enemy...
+27 Kamjin the Ally Killer... Still, I want to see how that enemy deals with him.
+=VV05
+1 Did you wait long? Sorry to call you out so suddenly!
+2 Not really. Busy with work?
+3 No, right now it's just concerts... But they're starting TV broadcasts on the ship soon, right?
+4 TV?
+5 Didn't you know? If the military helps out, the station could open next week. Then I'll be even busier than now, I guess.
+6 It's not easy being you, Minmay.
+7 So anyway, for the opening there's a show called "Miss Macross", and I have to be in it.
+8 A contest, huh? But I'm on duty that day.
+9 ...You won't come and cheer me on? ...I'm really not sure of myself...
+10 What are you talking about? You're bound to win, Minmay.
+11 Oh, well, I'll sneak out somehow and come to watch!
+12 Really? I'm so happy! I already got you a ticket. Here.
+13 Oh, thanks.
+14 You're not going just to see the other girls, are you?
+15 M-m-me? No way! Hahaha.
+16 You approved Kamjin's attack?
+17 Yes. He proposed a plan to capture the Macross with gravity mines.
+18 Gravity mines! Our own ships will be trapped by that giant planet as well!
+19 I will only use the one ship of his fleet that controls the mines.
+20 Captain, the ship is drifting off course. At this rate, we'll go into Jupiter...
+21 Were the calculations correct? Check them again.
+22 There is nothing wrong with our course data. Jupiter's gravity has become stronger than past data show.
+23 Bring us back on course. We're leaving its gravity field.
+24 Gravity is still increasing! This isn't normal! It's as if it were aimed right at our ship...
+25 Form a recon team and search the area. Quickly!
+26 Is this the enemy's doing, too?
+27 That would be the natural conclusion.
+=VV06
+1 What is it? You said it was urgent...
+2 Oh, sorry. You see, I got in. I passed the application round.
+3 For what?
+4 You know that new TV station? They're having an event called "Miss Macross"...
+5 You're going to be in it, Gina? Really?
+6 Yep. It's live, tonight. They say Lynn Minmay is in it, too!
+7 So I want you to come and cheer for me. I got you a ticket and everything...
+8 ...But come on. Do you really think you can beat Minmay?
+9 What do you think, Kei?
+10 It wouldn't be fair if I said it, would it?
+11 Oh, you! Are you coming or not!?
+12 It's live, right? I'll watch it on TV. Don't worry. You're going to win, Gina.
+13 ...Really?
+14 As long as Lynn Minmay doesn't... Ow! Ow, ow!
+15 Kei, you jerk! I hope you get shot down!
+16 Okay, okay! I'll come and watch!
+17 The Macross is sending out strange radio waves.
+18 What do they say?
+19 It seems to mean "testing in progress".
+20 They may be developing a new weapon. Send out a recon team.
+21 "Miss Macross", huh? You should have entered, too.
+22 You must be joking! Someone like me...
+23 Oh, don't be so modest.
+24 ...Something on the radar! They look like enemy fighters. Captain...
+25 The captain's taking a break in his cabin. Let's scramble the squadrons on standby!
+26 Honestly! Of all the times!
+27 Skull Squadron on standby! Scramble!
+28 Scramble?
+29 Is it just you? Where's Major Focker?
+30 Er, um, I think he's having his dinner...
+31 Get all your men together at once! Honestly!
+32 Lieutenant Ichijyo! Lieutenant Ichijyo!
+33 Uh-oh. Caught already.
+34 You're supposed to be on standby! What are you doing away from the base!?
+35 I was just getting something to eat!
+36 Get back to the flight deck, and hurry! This is a scramble! And this is going on your record!
+=VV07
+1 The messages, pictures and reports of the scouts we sent to the Macross contain many astonishing facts.
+2 And none of it is in your records?
+3 No, sir. Or only in fragments. And the creatures aboard that battleship are... Micronians.
+4 Micronians! Those tiny creatures! Why would anyone choose to look like that?
+5 I do not know. But our Zentradi records say: "Do not lay hands on the Micronians."
+6 If that record is correct, we must stop our attack on that planet... But I also want reliable information about them.
+7 Instead of the ship itself, why not obtain some samples?
+8 Is there a good way to do it?
+9 Energy waves, many of them, coming in!
+10 All hands, brace for impact!
+11 ...Damage in several sections. The radar room took a direct hit. Radar is out.
+12 A warning shot... If they were serious, we wouldn't stand a chance...
+13 ...We're receiving a message. It doesn't seem to be from UN headquarters.
+14 Hmm. ...What does it say?
+15 The enemy... demands our surrender. Captain, your answer?
+16 So they already speak our language. No answer needed. Head into the asteroids. ...We need a recon team, to see what they are up to...
+17 Captain...! I'll go.
+18 They do not answer. It seems the Macross is heading into the asteroids. What will you do?
+19 The enemy is sure to send out scouts. We lure them in front of this ship and capture them.
+=VV08
+1 Leader! We have to ask for a rescue team, now!
+2 Kei, I know how you feel. But this was a dangerous mission from the start. Even if we ask, they won't send a rescue team.
+3 How about a "recon team"? Or a "strike team"?
+4 I see. That might work. I'll go and talk to them.
+5 That was brilliant.
+6 Some of us have brains, unlike you.
+7 Why don't you quit flying and become a staff officer?
+8 Hmph!
+9 Why did you turn yourselves into feeble Micronians? Explain! Or else this woman...
+10 Ugh... It hurts...!
+11 Stop it! We've been this size since we were born!
+12 Oh? Then who created you?
+13 Who...? Well, our mothers.
+14 Muh-ther? What is a muh-ther? Is it your ruler?
+15 A female parent! A man and a woman fall in love, and that's how children like us are born!
+16 Fall in love? What does one do?
+17 Well, they kiss, they hold each other... You don't even know that?
+18 Kiiiss? Very well. You there, show us this act called a kiss.
+19 Two guys? You've got to be kidding!
+20 Then I will crush you in my hand, too!
+21 Whoa! L-let go! Damn it!
+22 No! Roy!
+23 Wait! ...I'll do it.
+24 Very well. If you try to run, I crush this man.
+25 Lieutenant Ichijyo, this is an order. Kiss me.
+26 Whaaat!? I can't just...
+27 It's our chance to see how they react. And Major Focker's life is at stake!
+28 Then go and do it with Kakizaki.
+29 I'd rather have you than him. Lieutenant Ichijyo, that's an order!
+30 All right, already...
+31 Ugh!
+32 O-O-OOOOH!
+33 Ouch! Tch! He just let go of me...!
+34 Roy! Are you okay!?
+35 Wh-what's happened to them...?
+36 Now's our chance! Run for it!
+37 Uuugh... Hah! Curses! Don't let them get away!
+=VV09
+1 That concludes my report on the recon mission.
+2 I see... It's an incredible story, but it seems to be true. You may go.
+3 ...Yes, sir.
+4 Lieutenant Ichijyo... Roy, was he... brave to the end...?
+5 ...Yes, ma'am!
+6 I see... That's all... I need to know...
+7 ......
+8 You fool... Roy. With Earth right in front of us...
+9 Claudia......
+10 ...I'm sorry. It was my fault...
+11 You mustn't blame yourself. ...If that's how you feel, then take good care of his Skull Squadron.
+12 ...Yes, ma'am!
+13 Leader... How are you feeling...?
+14 I hear Major Focker has retired... So he's gone, too... And I just won't die.
+15 Please don't say things like that!
+16 It's time for me to retire as well... Kei, you take over Brown Squadron.
+17 Leader! He hasn't been with us for three months!
+18 Leader...!
+19 Dee, you're to command the new Scarlet Squadron. The brass has approved it. This is an order.
+20 The fold line to Lord Boddole Zer is open.
+21 Good.
+22 Britai, I have seen your records. It seems we have touched something terrible. Those are the "Protoculture".
+23 My lord, what is this "Protoculture"? I find nothing about it in my records...
+24 Our distant ancestors. It was an age when we were the size of Micronians, and men and women lived together.
+25 But there are also records that those who touched their "culture" lost the will to fight and perished. Go on studying that ship.
+26 Culture, my lord...?
+27 As reinforcements I have sent the 34th Meltrandi Branch Fleet.
+28 The women's fleet? Why would you...?
+29 This time we face creatures whose men and women live together. We can observe how they react.
+30 You have found a way to capture the Macross?
+31 Yes, sir. On the fourth planet, here, there is a building just like theirs. We will send a message from it in their language.
+32 Hm. And attack when they land?
+33 No, sir. We have already buried the gravity mines that Kamjin used. Those will capture them.
+34 I see. And there were none of them on that planet?
+35 It seems the place was abandoned.
+36 Very well. Order Milia 639 of the Meltrandi fleet to attack.
+37 A message from Mars? Nonsense. The base was abandoned during the UN Wars!
+38 A message... from Mars?
+39 But it keeps sending a distress signal. Could there still be someone there?
+40 Captain, there might be survivors.
+41 Miss Hayase... I know how you feel, but...
+42 And we might be able to take on supplies! Please let me go and look!

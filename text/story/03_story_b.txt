@@ -1,0 +1,629 @@
+# Story scenes, chapters 10 to 20
+=VV10
+1 Captain, what did UN headquarters say?
+2 We may not return to Earth, and we may not hand over the civilians. They refused everything.
+3 What! But why......
+4 The existence of the aliens was top secret. Even the first attack was hushed up. And now we have to head for the Moon.
+5 That can't be...
+6 Arrange for a special broadcast at once...
+7 I hear you made your debut. Congratulations.
+8 Thank you. You got promoted, didn't you?
+9 ...Yeah. Sort of.
+10 If we get back to Earth like this... will you stay in the military?
+11 ......I'm not sure.
+12 Why did you join up?
+13 ...Maybe... because I want to protect you, Gina.
+14 Liar! You joined before we even met again. ...Why don't you quit? Being a soldier doesn't suit you.
+15 ...And you, Gina? Will you go on being a singer?
+16 Doesn't it suit me?
+17 Nope. It doesn't.
+18 Hmph. ...I have to go now. An urgent job came up.
+19 Wasn't this your day off?
+20 It's a scramble. No complaining! I'll be on the live show at noon, so you'd better watch! Your answer?
+21 Yes, ma'am. Good luck.
+22 Um... Ichijyo?
+23 Captain Hayase? What's the matter? Another recon mission?
+24 No, I wanted to apologize for what happened at the Mars base...
+25 Don't worry about it. It's not like you to be so meek, you know!
+26 I'm truly sorry. I was so upset...
+27 Wh-what's with you today? Are you sure you're not just tired?
+28 ...Everyone, the Macross... is going to... leave Earth! This... is the decision of... the UN Government. All of you...
+29 ......
+30 Everyone, the Macross is leaving Earth again. But I'm sure the day will come when we can go home!
+31 Until that day, let's think of the town we built in the Macross as our home, and fight for the Earth!
+32 For our home, the Earth, and for everyone on the Macross, I'm going to sing.
+33 ......
+34 That broadcast tells us that the ship... the Macross... is going to leave this planet.
+35 Milia 639 of the Meltrandi offers to go in as a spy and find out about the enemy...
+36 Let her do as she likes. She wants to make up for her last failure. Form a strike force to cover her entry.
+=VV11
+1 Are you... the pilot of the blue machine?
+2 And you are? I don't think we've met...
+3 I must talk to you. Come to the place called Central Park tonight at ten.
+4 Central Park?
+5 Sorry to keep you waiting, Max. Shall we go and eat?
+6 Oh, sorry, Skipper. Something urgent came up. Let's do it another time.
+7 Funny guy. It was his idea...
+8 ...Kei. There's a call for you. A woman.
+9 ......Okay.
+10 ...Gina?
+11 Kei...
+12 ...I saw the broadcast. You really did your best.
+13 I'm in Central Park. ...Will you come?
+14 ...I'm sorry, Gina. I'm on duty. Some other time.
+15 ......All right. Bye, then.
+16 Are you sure? Shouldn't you go to her?
+17 ...That's why I told her it doesn't suit her...
+18 What?
+19 Tell me. Why did you try to kill me? What have I ever done to you?
+20 You are... my very own enemy! You shot me down, me, one of the Elite Guard! You wounded my pride!
+21 You're... an alien!
+22 But now I have lost to you again... Kill me!
+23 ......
+24 What is it! Why don't you kill me!?
+25 ...Beautiful...
+26 ...Beau-ti-ful...?
+27 Skipper, there's something I'd like to talk to you about...
+28 What is it? You're so formal...
+29 The thing is, there's a woman I want to marry, but there's a problem...
+30 Are her parents against it?
+31 She's one of the enemy aliens.
+32 ...! Wh-wh-WHAT!?
+33 Skipper, I'd like you to talk to the brass about granting her asylum.
+34 H-hold on a second! I can't do that!
+35 I've asked her to come here. Milia!
+36 I am... in your hands...
+37 L-likewise...
+38 Now, what did you want to discuss with me, Captain Hayase, Lieutenant Ichijyo?
+39 Well, sir... One of my men says he's getting married... And the lady is... an alien.
+40 What?
+41 She says there are other defectors aboard the Macross as well.
+42 The tests are done. Here.
+43 Thank you. ......Captain, there's something else you should see.
+44 What is it? ......This is...!
+45 We tested their blood. In genetic structure and everything else, there is no difference between them and us.
+46 ...I see. This might be the key to ending the war. I'll grant them asylum. Miss Hayase, please arrange the wedding.
+47 Yes!
+48 Yes, sir! I'll see to it right away!
+49 Wh-what is the meaning of this!?
+50 ...It seems to be called a "wedding". A ceremony so that a man and a woman may live together.
+51 No, I mean that woman. Isn't that Milia of the Meltrandi fleet, the one we sent in as a spy!?
+52 Indeed. It is beyond my understanding.
+53 Instead of killing an enemy soldier, they accept her as a friend and live with a different creature. Why?
+54 They call it "love". They say they could not live without it.
+55 I can hardly believe it. But its charm has drawn many of our soldiers to flee to the Macross...
+56 To flee!?
+57 I looked into it. It seems the Micronian chamber was used without permission.
+58 De culture......
+=VV12
+1 The riots on our ships are still going on. They seem to be spreading to the whole fleet.
+2 What are their reasons? What do they want!?
+3 It seems that there were more soldiers who like the culture of the Macross than just those who defected...
+4 So they refuse to attack the Macross... Very well. The operation is canceled. Send the Macross an offer of peace talks.
+5 Yack! But that means defying Supreme Command. And Lord Boddole Zer's main fleet will soon be here...
+6 There is no other way. We have come to know culture, too. Sooner or later, he is bound to destroy us.
+7 Captain, there seems to be a message from the Zentradi ship.
+8 Another demand to surrender...?
+9 No, it seems to be something else. Shall I put it through?
+10 Please do.
+11 This is Britai 7018, commander of the 67th Grimal Fleet.
+12 Bruno J. Global, captain of the Macross.
+13 My fleet wishes to open peace talks.
+14 Peace talks, you say!?
+15 But only my fleet. The Boddole main fleet will follow... 4.8 million ships, coming to wipe out the crew of the Macross.
+16 4.8 million......!
+17 We would like to help the Macross. We have come to know culture, and we wish to protect it.
+18 If the Macross leaves this planet, you may have a chance of survival.
+19 ......Thank you for your warning, Commander Britai.
+20 But this ship belongs to the UN Government of Earth. And above all, we are people of the Earth. We cannot leave.
+21 ...I see. ...Then there is nothing for it but to take on the Boddole main fleet...
+22 We are grateful for your help, Commander Britai.
+23 What's wrong, Misa? I heard the peace talks with the Zentradi are going well.
+24 I contacted UN headquarters and asked them to choose the path to peace. But they mean to fight to the bitter end...
+25 I see... Damn it, they don't know a thing!
+26 And... soon this peace won't mean anything anymore...... The enemy's huge fleet of 4.8 million ships will be here...
+27 Th-that's...!
+28 ...Just when... just when there was some hope. They're human, just like us, and we'd found a way to peace......!
+29 ...I know! Captain Hayase, I've got an idea!
+30 The ones who defected to us told me that what caught their interest most were the songs they heard from the Macross.
+31 And the women singing them.
+32 You mean... Minmay and Gina?
+33 Right. If we broadcast from the Macross over a wide area......
+34 ...You're right. I'll talk to the captain! ...I can really count on you, Hikaru.
+35 Huh? Wh-what?
+36 See you later.
+37 ......!
+38 Hikaru...!
+39 Defold reaction. The numbers are rising. They're off the scale!
+40 So they have come... All fighters, prepare to scramble!
+41 Gina? Are you there?
+42 Kei! How did you get in here?
+43 I swiped a white coat, so the doctors and reporters wouldn't notice me.
+44 I heard you were laid up, but you seem to be all right.
+45 ...Yeah.
+46 This war will be over soon. Then we can really go home to Earth. ...Gina, will you go on being a singer?
+47 ...I... don't want to sing anymore.
+48 Because of that broadcast? That sort of thing happens to every star, doesn't it?
+49 I'm... not as strong as you, Kei...
+50 It's a scramble. I have to go.
+51 Oh, wait...!
+52 Don't worry. I'll be right back.
+=VV13
+1 The riots on our ships are still going on. They seem to be spreading to the whole fleet.
+2 What are their reasons? What do they want!?
+3 It seems that there were more soldiers who like the culture of the Macross than just those who defected...
+4 So they refuse to attack the Macross... Very well. The operation is canceled.
+5 B-but that means defying Supreme Command... And Lord Boddole Zer's main fleet will soon be here...
+6 Then let us leave the rest to Lord Boddole Zer. If this goes on, my fleet will collapse from within.
+7 Captain, there seems to be a message from the Zentradi ship.
+8 Another demand to surrender...?
+9 No, it seems to be something else. Shall I put it through?
+10 Please do.
+11 This is Britai 7018, commander of the 67th Grimal Fleet.
+12 Bruno J. Global, captain of the Macross.
+13 My fleet wishes to propose a truce.
+14 A truce? ...Very well. We accept.
+15 But only my fleet. The Boddole main fleet will follow... 4.8 million ships, coming to wipe out the crew of the Macross.
+16 4.8 million......!
+17 We do not wish to touch the Macross. If you leave this solar system, you may have a chance of survival.
+18 ......Thank you for your warning, Commander Britai.
+19 But this ship belongs to the UN Government of Earth. And above all, we are people of the Earth. We cannot leave.
+20 ......I see. ...Then I will say no more.
+21 Thank you for the warning, Commander Britai. We are grateful.
+22 What's wrong, Misa? I heard we've signed a truce with the Zentradi.
+23 I contacted UN headquarters and asked them to choose the path to peace. But they mean to fight to the bitter end...
+24 I see... Damn it, they don't know a thing!
+25 And... soon this truce won't mean anything anymore...... The enemy's huge fleet of 4.8 million ships will be here...
+26 Th-that's...!
+27 ...Just when... just when there was some hope.
+28 They're human, just like us, and we'd found a way to peace......!
+29 ...I know! Captain Hayase, I've got an idea!
+30 ...?
+31 The ones who defected to us told me that what caught their interest most were the songs they heard from the Macross.
+32 ...And the women singing them.
+33 You mean... Minmay and Gina?
+34 Right. If we broadcast from the Macross over a wide area......
+35 ...You're right. I'll talk to the captain. I underestimated you, Ichijyo.
+36 Hahaha. It's nothing, really.
+37 Defold reaction. The numbers are rising. They're off the scale!
+38 So they have come... All fighters, prepare to scramble!
+39 Gina? Are you there?
+40 Kei! How did you get in here?
+41 I swiped a white coat, so the doctors and reporters wouldn't notice me. I heard you were laid up, but you seem to be all right.
+42 ...Yeah.
+43 This war will be over soon. Then we can really go home to Earth. ...Gina, will you go on being a singer?
+44 ...I... don't want to sing anymore.
+45 Because of that broadcast? That sort of thing happens to every star, doesn't it?
+46 I'm... not as strong as you, Kei...
+47 It's a scramble. I have to go. Let's talk about it another time.
+48 ......
+49 I'll do my best, so hang in there, Gina.
+50 ...Kei, you jerk... You're never there when it matters...
+=VV14
+1 Bridge! The prototype has crashed! Send a recovery team and medics, on the double!
+2 Roger. They're on their way.
+3 What happened?
+4 An accident with the new prototype fighter. The system isn't finished, and they say it's terribly unsafe for the pilot.
+5 Lieutenant Vermil of Scarlet Squadron was doing the test today.
+6 If even an ace pilot can't handle it, we'll have to cancel production...
+7 I'm sorry... I messed up...
+8 Don't worry about it. That machine was unstable. Don't talk anymore.
+9 ...Don't tell... him... please... Major...
+10 ...He's such a fool... He'd want... to fly that thing...
+11 Don't worry. I'll think of something to tell Kei.
+12 .........
+13 Dee...
+14 The riots on our ships are dying down.
+15 What a disgrace, in the middle of a vital operation. What were their reasons? What did they want?
+16 It seems that there were more soldiers who like the culture of the Macross than just those who defected...
+17 So they refused to attack the Macross... But once Lord Boddole Zer arrives, they can no longer afford to.
+18 You will leave everything to his lordship?
+19 There is too much about the Macross that is uncanny. It may be more than our fleet can handle alone.
+20 What was that? The enemy fleet seemed to be in quite some confusion...
+21 There is much we don't know... But this time they came in very large numbers.
+22 Did our broadcast of the wedding provoke them?
+23 If so, we are in greater danger now than ever before.
+24 Couldn't they understand it?
+25 No, I think they understood, and decided that we are dangerous. There's no telling how many will come from now on.
+26 But... some of them did defect to us!
+27 ...If only we could talk to their leaders. I'll try to persuade UN headquarters to make contact with the aliens...
+28 ...Contacting UN headquarters...
+29 What's wrong, Misa? You look down.
+30 I contacted UN headquarters and asked them to choose the path to peace. But they mean to fight to the bitter end...
+31 I see... Damn it, they don't know a thing!
+32 And... since we broadcast that wedding, the enemy's attacks have only become fiercer.
+33 ...I know! Captain Hayase, I've got an idea!
+34 ...?
+35 The ones who defected to us told me that what caught their interest most were the songs they heard from the Macross.
+36 And the women singing them.
+37 You mean... Minmay and Gina?
+38 Right. If we broadcast from the Macross over a wide area......
+39 ...I see. I'll talk to the captain, but don't get your hopes up.
+40 Captain, defold reaction!
+41 Enemy reinforcements...! How many?
+42 One million... No, two million ships, and still rising!
+43 My God...!!
+44 They're off the scale!
+45 Scramble! Go to first-class alert.
+46 Gina? Are you there?
+47 Kei! How did you get in here?
+48 I swiped a white coat, so the doctors and reporters wouldn't notice me.
+49 ...Kei. ...I... don't want to sing any...
+50 I'm sorry, Gina. It's a scramble. I have to go.
+51 Oh, wait...! There's something I really have to tell you!
+52 Don't worry. I'll be right back.
+53 Kei......
+54 Leader... I mean, Major. Have you seen Lieutenant Vermil?
+55 ......Yes.
+56 Scarlet Squadron isn't ready to launch yet. Is something the matter with her?
+57 I'll get them ready and send them out. You look after your own squadron.
+58 Is she feeling ill or something?
+59 Kei, this is an order. Concentrate on your mission.
+=VV15
+1 M-Minmay! What's the matter? Is your work going all right?
+2 ......
+3 I'll make some coffee, okay? Have a seat...
+4 ...Hikaru...
+5 I love you...
+6 ...!
+7 I won't ask what there was between you and that lady officer.
+8 ......Minmay, I...!
+9 Hikaru! They've approved the plan......
+10 C-Captain Hayase!
+11 ...The operation... will go ahead. We'll ask Miss Minmay here... to sing.
+12 ...I wanted you to be the first to know...
+13 It's not what you think! This is...
+14 Not what she thinks!? How can you...!
+15 Oh...
+16 Not what she thinks!? That's too cruel!! How could you!!
+17 Minmay! Mi...
+18 ...Why don't you go after her? Don't hold back because of me... You may never see her again...
+19 Being pitied... only makes it worse...
+20 It's not like that!
+21 It's nothing like that... When we were captured, when it was just the two of us, I realized something.
+22 The one I want by my side, always... is you...
+23 Misa!
+24 ...Heh heh... Isn't it funny...
+25 ...The tears... just won't stop...
+26 Hikaru...!
+27 First-class alert...!
+28 Hikaru... Go after Minmay!
+29 ...Misa...
+30 The only one who can get her to sing... is you!
+31 So they've finally come. First-class alert...
+32 I hear Lynn Minmay's going to sing during the operation. Too bad it's not Gina... Have you said goodbye to her?
+33 ...It's not like I'm bound to die.
+34 The heart of the fleet is Boddole's flagship. If it is destroyed, they will fall into confusion.
+35 We will cover the Macross. Meanwhile, we want your fighters to break into Boddole's flagship.
+36 Understood. We'll do that.
+37 Hikaru... You came for me...
+38 ...Minmay. I want you to sing for us.
+39 ...Why...? Hikaru?
+40 Wipe all who possess "culture" from the universe. Begin with that planet!
+41 Open fire! Gadoras!
+42 Oh, no! The Earth!
+43 Noooooo! Father! Mother!!
+44 It's all over... After the Earth, it will be us...!
+45 It's not over yet!
+46 As if singing could win this for us!
+47 Just stay with me, Hikaru... At least when we die...
+48 This isn't just about us. It's for everyone on the Macross!
+49 Why can't we be the only two people in the world...?
+50 I wish everybody but you and me would just die!
+51 Stupid!
+52 Ow!
+53 ...Roy and Kakizaki, they're all dead...!
+54 There was so much... they still wanted to do...
+55 ...!
+56 But you can still sing!
+57 ......I'm sorry, Hikaru. I don't know what came over me...
+58 If I don't sing now, my parents will never rest in peace.
+59 Minmay...
+60 I'll sing. With all my heart!
+=VV16
+1 M-Minmay! What's the matter? Is your work going all right?
+2 Yeah... I just suddenly wanted to see your face.
+3 Well, look at it as long as you like. I'll make some coffee, okay?
+4 Okay...
+5 Ichijyo! They've approved the plan......
+6 C-Captain Hayase!
+7 ......Excuse me.
+8 ...The operation... will go ahead. In the decisive battle, Miss Minmay here will sing, to make the enemy stop.
+9 What does she mean? Hikaru!
+10 Wh-what she means is...
+11 That's awful!! My songs, for that...! How could you!
+12 Minmay! Mi...
+13 Why did you have to say that here and now!
+14 ......Hikaru.
+15 ...I... was in love with you...
+16 What!?
+17 ...Goodbye...!
+18 ...M-Misa!
+19 Lynn Minmay... has disappeared, you say?
+20 Yes, sir... I'm so sorry.
+21 Well, if she can't sing, there's nothing we can do.
+22 What about another singer? The one who was in that press broadcast...
+23 Miss Gina Perona, was it? This battle will decide whether mankind lives or dies.
+24 I wonder if she can stand the pressure...
+25 Last time, Minmay had to take over halfway through...
+26 Ask her to appear...
+27 So they've finally come. First-class alert...
+28 Have you said goodbye to her?
+29 ...It's not like I'm bound to die.
+30 Honestly. You're no fun to tease... Always so cool about everything...
+31 Izuchi! The captain wants to talk to you!
+32 Captain Hayase! It's been a while. ...What is it? We're on first-class alert, aren't we...?
+33 It's an urgent mission. I hear you know Miss Gina Perona...
+34 Isn't Gina here with you?
+35 Gina? No, not here... Has something happened to her?
+36 We want her to sing in this operation to confuse the enemy, so that we can destroy their flagship.
+37 You can't be serious! Gina isn't a weapon...!
+38 Lieutenant Izuchi!
+39 Kei, go and find Gina. That's an order. Is that all right with you, Captain Hayase?
+40 Major Ijuin! You can't mean that!
+41 Thank you very much, Major.
+42 We're counting on you, Kei. The future of mankind depends on it!
+43 ...Please take care of things here...!
+44 Wipe all who possess "culture" from the universe. Begin with that planet!
+45 Open fire! Gadoras!
+46 Oh, no! The Earth!
+47 ...We've lost contact with Alaska headquarters...
+48 My God...
+49 ...If we destroy the enemy's flagship, their fleet should withdraw.
+50 But there are countless ships between us and the flagship...
+51 That's what this operation is for. If only they are shaken enough to stop moving...
+52 ...Lord Boddole Zer has ordered us again and again to join the battle...
+53 Tell him we are busy putting down riots.
+54 But, sir...
+55 It's the truth. It can't be helped.
+56 I've been looking everywhere for you, Gina.
+57 K-Kei...!
+58 And here you are, right outside my room. The last place I'd look...
+59 Kei, I...
+60 I know. You said you didn't want to sing anymore.
+61 ...Did you... come to make me sing, too?
+62 That's what they asked me to do... Have you heard what the job is?
+63 No. Only that it's to raise morale...
+64 They want to let the enemy hear your song, and attack while they're stunned.
+65 That's horrible! To use my songs... for something like that...!
+66 "For the future of mankind," they told me...
+67 That's no excuse...!
+68 People like that... ...I think they'd be better off extinct.
+69 What?
+70 Just because the others don't know songs, don't know culture... ...It's pathetic.
+71 ......Kei......
+72 But then... I remembered what the enemy soldiers who defected said...
+73 The ones on that broadcast, when they were granted asylum?
+74 The reason they defected was songs. And they longed for a world where men and women live together.
+75 ...So if we let them hear more, more of them might come over to us?
+76 Yeah. The odds are slim. But if that happens, I'll be proud to be from Earth.
+77 I have to go now... Gina. ...What will you do?
+78 ...I'll sing! If you're going, Kei, then so will I...!
+79 ...Thank you, Gina.
+80 So... you will come back, won't you?
+81 Of course I will. ...Let's go! There's a stage on the bridge of the Macross!
+=VV17
+1 M-Minmay! What's the matter? Is your work going all right?
+2 Yeah...
+3 I'll make some coffee, okay?
+4 ...Hikaru. We hardly ever see each other these days.
+5 Yeah... We've been flying a lot of missions.
+6 Or have you found someone you like?
+7 ......Of course not.
+8 Ichijyo...!
+9 C-Captain Hayase!
+10 They didn't approve your plan...
+11 What...!
+12 ...UN headquarters still insists on fighting to the bitter end...
+13 That's all I wanted to tell you... Goodbye......
+14 Misa!
+15 Don't go!
+16 Oh...
+17 Why...? Why do you go out and fight? Just leave the military...!
+18 Minmay...
+19 Please... Stay with me...
+20 Minmay... I have to go. Not just for you, but for the Macross and for the people of Earth.
+21 You're not the only soldier there is!? Even if you didn't go...
+22 I love your songs, Minmay.
+23 What...?
+24 The reason I fight and the reason you sing are one and the same, Minmay.
+25 ...Dee is... dead?
+26 While testing the new fighter...
+27 There it is... The VF-X3SC, "Star Crusader". It was meant to be the successor to the Valkyrie.
+28 ...She was...
+29 It was developed purely for combat in space.
+30 ...Dee was flying... this thing...?
+31 They built it for agility above all, but the inertia control was unstable... Internal injuries. It was too late for her...
+32 ...What will happen to it now?
+33 The project was canceled. It has firepower, so I suppose they'll use it as a Destroid.
+34 ......
+35 Misa!
+36 ...Ichijyo! We're on first-class alert. Get to the flight deck, quickly...
+37 Please! Broadcast songs to the outside! Even just what the TV station is sending!
+38 Lieutenant Ichijyo, this was decided by UN headquarters. I cannot overrule them.
+39 It's a matter of life or death for the Earth. It's worth a try!
+40 And if it makes things worse, who will take responsibility?
+41 How could things possibly get any worse!?
+42 Ichijyo!!
+43 ! Misa...
+44 I'll see what I can do about it. Please go back to Skull Squadron, quickly.
+45 ...Understood. I leave it in your hands...
+46 The enemy has about six million ships. They have surrounded both the Macross and the Earth...
+47 He's right. It can't get any worse than this.
+48 Captain...
+49 That plan of yours. Please go ahead with it.
+50 Kei! You have a visitor.
+51 Kei...
+52 Gina! Leader, we're on first-class alert...!
+53 Do you think I could turn down a girl who begs like that? For a soldier, that's the way to look at it.
+54 But still...!
+55 ...Not saying goodbye is something you'll both regret. I'll leave you two alone. Standby in ten minutes.
+56 ...Leader...
+57 I heard this might be your last flight, so I begged them to let me in...
+58 Don't worry. It's the same as always. I'll be right back.
+59 You always say that. I'm scared. Scared that you won't come back...
+60 I promise I will. You've got a concert, don't you? They'll be mad if you're late.
+61 Yeah...
+62 Good luck. Sing your best. Everyone will be listening.
+63 Okay. Good luck to you, too, Kei. It's a promise. Come back alive!
+64 Wipe all who possess "culture" from the universe. Begin with that planet!
+65 Open fire! Gadoras!
+66 Oh, no! The Earth! The Earth...!
+67 ...We've lost contact... with Alaska headquarters...
+68 My God...
+69 It's begun...! Damn it...! Major Ijuin, please let me use the "Crusader"!
+70 No. It's too dangerous. I can't let you fly it.
+71 That machine can break through their lines! Please let me do it!
+72 If we destroy the enemy's flagship, their fleet should withdraw.
+73 But there are countless ships between us and the flagship...
+74 Hmm...
+75 Our song should bring them to a halt.
+76 Then we'll have to take our chance at that moment.
+77 Yes, this is the bridge.
+78 This is Major Ijuin. I request permission to use the X3SC.
+79 Major!
+80 Major Ijuin requests permission to use the X3SC prototype...
+81 Isn't that the machine that was canceled?
+82 Permission granted. He may have something in mind.
+83 Whatever you do, don't brake hard. Make use of its acceleration, nothing else.
+84 Thank you, Major.
+85 Hmph. I was going to use it myself, you know. You always run off with the best part...
+86 The best part?
+87 Lieutenant Vermil was thinking of you till the very end.
+88 ......
+89 And how did you feel about her?
+90 ...Do I have to answer that?
+91 ...Don't do anything reckless. For her sake, too.
+92 ...Take care, Major.
+=VV18
+1 Main target: A-133, Z-165!
+2 Roger!
+3 OOOH!
+4 PROTO... CULTUUURE!
+5 Take this!
+6 UWOAAAAAAAAAGH!!
+7 Skull 1 to Delta 1. Mission accomplished. Returning to ship.
+8 Oh... This is Delta 1. Roger that...
+9 The hard part is yet to come...
+10 Hm?
+11 In this galaxy alone, there should be over a thousand more fleets with mobile fortresses like Boddole's.
+12 True enough. But a single song has achieved all this. We can only believe in the power of culture...
+13 Welcome back, Kei...
+14 Gina!
+15 I'm no match for her after all. For Minmay.
+16 ...You think so? So what will you do?
+17 When we get to Earth, I'll retire. I'll find an ordinary job again.
+18 That's a shame. I'll miss your songs. Rebuilding the Earth will be hard. Don't people need all the comfort they can get?
+19 ...Really? You'll miss them, Kei...?
+20 Yeah. I mean it.
+21 All right! Then I'll put off retiring! Don't you forget what you just said!
+22 I won't. That's a promise.
+23 Hikaru! I'm sorry, Hikaru. I caused you so much trouble...
+24 Thank you, Minmay. You saved our lives.
+25 Thanks to you, the Macross, no, all mankind was saved. We are deeply grateful.
+26 Oh, no... I just...
+27 Hikaru, I'll never say again that I won't sing. I'll go on singing forever. For everyone.
+28 Minmay, take good care of your songs.
+29 Minmay...
+30 ...I have to go now. Goodbye, Hikaru!
+31 ......
+32 Are you sure? Is it really all right...?
+33 A girl like Minmay... isn't one that someone like me can hold on to...
+34 But listen. Can't you hear it?
+35 Hear what?
+36 Minmay's song...
+=VV19
+1 Main target: A-133, Z-165!
+2 Roger!
+3 OOOH!
+4 PROTO... CULTUUURE!
+5 Take this!
+6 UWOAAAAAAAAAGH!!
+7 Skull 1 to Delta 1. Mission accomplished. Returning to ship.
+8 Oh... This is Delta 1. Roger that...
+9 Kei! Keiii! You're alive!
+10 Yeah. You sang so well. I'm proud of you.
+11 Thanks to you, the Macross, no, all mankind was saved. We are deeply grateful.
+12 Oh, no... I just...
+13 Kei, I'll never say again that I won't sing. I'll go on singing forever.
+14 I'm glad. Don't ever forget how you feel now, okay?
+15 I won't! I've got to run. They want me to sing again. See you later!
+16 Good grief.
+17 Well done. You really pulled it off.
+18 No, I'm just glad you're safe, too, Dee.
+19 Dummy. That compliment was for her.
+20 Sure, sure.
+21 What will become of us now? Of the Earth?
+22 Same as always, I guess. More people, new towns, men and women getting married...
+23 And having children... ...Don't you think so, Dee?
+24 ...Izuchi?
+25 Ah, there you are. Lieutenant Izuchi!
+26 Oh, Captain Ichijyo. And Captain Hayase.
+27 Thank you for talking Gina into it.
+28 Well, it was an order... And besides... I never thought she really disliked singing.
+29 And... if you ask me, there's no one in the world who truly hates songs...
+30 We'll be landing on Earth soon. Until then, we'd like you to sing for our civilians. Is that all right?
+31 Yes! ......Huh?
+32 ......
+33 M-Miss Minmay!?
+34 May I... sing with you?
+35 Y-yes! I'd love that!!
+=VV20
+1 Main target: A-133, Z-165!
+2 Roger!
+3 OOOH!
+4 PROTO... CULTUUURE!
+5 Take this!
+6 UWOAAAAAAAAAGH!!
+7 Skull 1 to Delta 1. Mission accomplished. Returning to ship.
+8 Oh... This is Delta 1. Roger that...
+9 Lord Boddole Zer's ship seems to have been destroyed. What shall we do?
+10 We can only withdraw. I underestimated the power of "culture"...
+11 Are we going to perish?
+12 I don't know. But... I envy them, those Protoculture.
+13 Sir? You envy them?
+14 ...Have you ever thought about what we should do once we rule the entire universe?
+15 ......
+16 Auxiliary engines 4 and 23 are gone as well.
+17 Power is dropping. At this rate, we'll fall to Earth.
+18 Prepare for landing at once.
+19 All Valkyrie squadrons, please return to the ship immediately.
+20 Skull 1, landed.
+21 Well done. The Macross will now prepare for landing and go down to Earth.
+22 Misa, is Brown 1 back yet? Lieutenant Izuchi's plane.
+23 ...No, not yet. We're taking the squadrons aboard now, but I doubt we can get them all in before we enter the atmosphere.
+24 Can't we leave the ARMD carriers in orbit?
+25 Both are badly damaged. ...Don't worry. Planes without much damage can enter the atmosphere on their own.
+26 Did you hear? We're going down to Earth!
+27 Yeah. We've... finally come home.
+28 I wonder if the Earth is all right... It was such a terrible battle.
+29 I wonder if everyone... is safe... And Kei...
+30 Time for the next stage. Let's smile and do our best, okay?
+31 Yes!
+32 Ugh... Where am I...? Was I knocked out...?
+33 I wonder if it's over... I hope the Macross is all right...
+34 Delta 1 to Brown 1, come in. ...Ah!!
+35 This is... Brown 1. I'm alive. In pretty bad shape, though...
+36 Please return quickly. The Macross is about to enter the atmosphere. The countdown has started!
+37 I'm sorry... I can't move. Please go ahead. I'll follow later. The plane itself is fine.
+38 But with those wounds...
+39 I wouldn't make it from here... I'll rest a little, then I'll come...
+40 U-understood. Please enter the atmosphere on your own. I hope you'll be safe.
+41 Brown 1... Roger...
+42 ...That's Gina's song... See, you're singing just fine...
+43 I'm sorry... I don't think I can keep my promise.
+44 3... 2... 1... Entry.
+45 Will the hull hold...?
+46 It's critical. I'm worried about the shock of the landing.
+47 It's terrible... The Earth, like this...
+48 ......
+49 Hey there...
+50 Major Ijuin! You're supposed to be resting...!
+51 Is Kei... is Lieutenant Izuchi safe...?
+52 We heard from him just now. He's going to land on Earth on his own.
+53 ......The VF-X3 is built purely for combat in space. It can't operate in the atmosphere...
+54 No! It can't be...!
+55 And he... must have known that, too...
+56 I can't hear Gina's voice anymore... They must have entered the atmosphere...
+57 Dee... The Macross is safe. You'll... be proud of me, won't you...
+58 ......Dee.

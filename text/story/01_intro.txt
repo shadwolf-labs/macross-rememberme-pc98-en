@@ -1,0 +1,49 @@
+# Opening, chapter introductions, endings. Format: head of tools/story.py
+=SO0000
+1 Das dacan de:zalug?/(So that ship isn't one of ours?)
+2 Sa. utomikes/(No, sir. Please have a look.)
+3 Yatt! Maikuran zugara?/(What's this! Is it Micronian-sized?)
+4 Tes protgiltu o:chaatz das dacan/(These are the parts of that ship/that we have collected so far.)
+5 Eskes te o:meltoranchatz dedanz rascas/(Indeed. It doesn't seem to belong/to the women, either.)
+6 Sa. maakaukest?/(No, sir. What shall we do?)
+7 Mi:deburadacan yatt de:alkes...?/(What in the world is aboard that ship...?)
+=TT01
+1 In 1999 a giant alien object fell to Earth. Mankind united under the UN Government and rebuilt it as the super dimension fortress SDF-1 Macross. At its launching ceremony, war broke out with the aliens. The Macross forced a space fold to escape.^The year is 2009.
+=TT02
+1 The fold threw the Macross to the edge of the solar system, and its fold system vanished. The way home would take many months. Meanwhile, pilot Hikaru Ichijyo tried to save the singer Lynn Minmay, and both fell into a sealed-off part of the ship.^Will the Macross ever return to Earth?
+=TT03
+1 Evading the aliens' relentless attacks, the Macross set course for Earth. For the long voyage, the people began to build a town in the civilian block. It almost looked as if they were trying to forget their fear of the unknown aliens closing in. The people of the Macross had set out to conquer their dread of space.
+=TT04
+1 The aliens raided the Macross almost like clockwork. Every time came the call to scramble. The troops were utterly worn out, and many lost their lives. The alien Zentradi were frustrated, too: most of their attempts to study or capture the Macross had failed.^Little by little, the Macross was losing strength.
+=TT05
+1 Having survived the battle at Saturn, the Macross headed for Jupiter. Its city grew fast and thrived, with homes and shops and places to have fun. Screens on the ceiling made day and night. The shelters were strengthened, too, ready for battle.^And at Jupiter, something was waiting...
+=TT06
+1 The danger at Jupiter was past, and a civilian TV station was about to open aboard the Macross, to entertain and to show the war through civilian eyes. To mark the event there would be a contest: "Miss Macross". The winner might even become a star.^The Zentradi were picking up the broadcast as well.
+=TT07
+1 The Macross moved into the asteroid belt between Jupiter and Mars. Beyond these countless rocks lay space held by the UN Forces. The long voyage of the Macross was nearing its end. But the Zentradi did not let this chance slip by.^This battle would become famous.
+=TT08
+1 People from the Macross had been captured by the aliens. Some had gone missing before, but never had officers been carried off into an enemy battleship. Only the high command, the bridge crew and a few of the pilots knew what had happened.^The Macross still drifted among the asteroids.
+=TT09
+1 The captured soldiers came back alive. What they had learned shed some light on the aliens: the Zentradi, a race of giants who know only war. But it came at a price. Roy Focker was killed and Giichi Ijuin was badly wounded.^From now on, the young must lead the fight.
+=TT10
+1 Leaving Misa Hayase's memories and a great scar behind on Mars, the Macross headed for Earth. Even in UN territory no help came, and the Zentradi fleet kept following at the same distance. Captain Bruno J. Global sent a message to Earth.^Where is the home of the Macross?
+=TT11
+1 The UN Forces ordered the Macross to the Moon. Just as HQ had planned, the Zentradi fleet followed. The civilians' anger at the military died down, and an uneasy peace returned. But an enemy intruder was hiding aboard.^When a Zentradi touches culture...
+=TT12
+1 The Zentradi had thrown a vast fleet at the lone Macross, but trouble within their ranks left them unable to act together. They were forced to withdraw for a time, and the Macross seemed to have survived its greatest crisis.^What would mankind do about the aliens now?
+=TT13
+=TT12
+=TT14
+=TT12
+=TT15
+1 At last the main fleet of the Zentradi appeared. Some six million ships: the greatest threat mankind had ever known was drawing near, and the UN Government had no answer. The Macross, now at peace with Britai's fleet, was searching for a way out.^The last moments of Space War I were approaching.
+=TT16
+1 At last the main fleet of the Zentradi appeared. Some six million ships: the greatest threat mankind had ever known was drawing near, and the UN Government had no answer. The Macross was hoping to find a way out through song.^The last moments of Space War I were approaching.
+=TT17
+1 At last the main fleet of the Zentradi appeared. Some six million ships: the greatest threat mankind had ever known. Blind to the facts, the UN Government insisted on fighting to the end. Aboard the Macross, people could only battle their own fear.^The last moments of Space War I were approaching.
+=TT18
+1 Slowly the Macross came down to Earth./Britai's fleet followed. What joined them/was culture, the fruit of peace, and love,/the bond between one person and another./With the Zentradi's help, Earth recovered./In time a new space fleet was formed./But the Macross was not among its ships.//The Macross no longer had to fight./It stood quietly in Macross City,/now the center of the Earth.//Watching the fleet set out for space,/the Macross had ended its long mission.
+=TT19
+1 The Macross came down to Earth. It lay/in ruins, but it was home. Here and there/people had survived. They began to rebuild,/and a new city grew around the Macross.//The Macross was repaired, and there were/plans to send it into space again. No one/knew when enemies might come from the stars./To protect the Earth, it had to be rearmed.//That day, mankind had its first war/between the stars, and the Macross/had been the trigger.//For the Macross, there is no rest yet...
+=TT20
+1 The Macross reached a world without life./This star was once called Earth. Mankind/had lived here, with a culture of its own.//But now there were no people left/except those aboard the Macross.//A month later, the Macross left home/once more and returned to space./It would never come back to this star.//The Macross set out to wander,/in search of a new home,/a place where mankind could rest...

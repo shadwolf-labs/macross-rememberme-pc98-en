@@ -1,0 +1,239 @@
+# Texts inside MAC.EXE: address in the data segment (hex) <tab> English. It must fit in the original's length; the rest is filled with spaces. %s %2d ... stay as they are.
+# table of unit sizes and orders, 4 letters each
+653d	 Sqn
+6542	 Flt
+6547	 Co.
+654c	 Co.
+6551	 Plt
+6556	 Plt
+655b	Ally
+6560	Ship
+6565	Foe
+656a	Spy
+656f	Ship
+6574	Fend
+6579	Fly
+657e	Rush
+6583	Aid
+6588	Scan
+658d	Move
+6592	Form
+6597	Load
+659c	Back
+65a1	Atk.
+# chapter names (the others are English already)
+65cd	ALL SCRAMBLE
+65eb	BATTLE: MARS
+6609	 LOVE FLOWS
+# end of a battle
+674c	Escorting Lt. Hayase's plane,
+676f	after a fierce attack,
+6788	Skull reached goal.
+679d	The flagship sank!
+67b0	Brown Squadron was wiped out.
+67d3	Skull Squadron was wiped out.
+67f4	Young pilot Kei Izuchi is dead.
+6815	Hikaru Ichijyo died in battle.
+6836	Pods broke through the defenses
+6859	and the Macross was sunk...
+687e	The Macross was too slow to win
+68a1	Skull was late to reach its goal
+68c4	and fell to the enemy main fleet...
+68e9	Its Transformation complete,
+690e	the Macross destroyed the enemy ship.
+# landing and launching
+6b01	ARMD-02
+6b0c	SDF Hangar
+6b17	SDF Base
+6b22	SDF Lab
+6b8b	Aid
+6ba2	Scan
+6c22	Macross Landing
+6c33	Distance:
+6c46	Fuel    :
+6c5b	Deck    :
+6c68	  Cannot return
+6c79	Land
+6c7e	 Sqn
+6c83	On board
+6c8c	 New
+6c97	Launching:
+6ca2	Go!
+6cac	Warning: a unit is at the launch spot.
+6cd3	Search mode:
+6ce0	Foes
+6ce5	Large forces
+6cf2	 sighted!
+6d1b	This is a Zentradi unit.
+6d3a	Has already moved.
+6d4f	Has already fought.
+6d64	This unit has finished acting.
+6d83	Can't change orders after moving.
+6da6	Can't change orders after acting.
+# side panel
+6dc9	 Sqn
+6dce	SDF Escort
+6dde	Zentradi
+6ded	Commander
+6e17	E
+6e2c	Fought
+6e36	%s
+6e40	 Sqn
+6e4a	Zentradi
+6e59	Commander
+6e83	E
+6e98	Fought
+6ea2	%s
+6f0c	Search mode:
+6f19	Ambush mode:
+6f26	Foes
+6f2b	Enemy
+6f32	Large forces
+6f3f	Huge force
+6f4a	 sighted!
+6f5b	 encountered!
+# menus
+6f84	Kits
+6f89	Stats
+6f90	Units
+6f97	Squads
+6fb7	Save
+6fc0	End Turn
+6fc9	Music
+6fd0	Sounds
+6fd7	Ending the turn.
+701b	Out of range.
+702e	Weapon:
+703c	(Range:
+7048	hex)
+704e	There is no target there.
+706b	One of ours is there.
+7084	Tactics  Move Atk. Def. Note
+70a1	%s
+70ad	 is
+70b2	now the order.
+70c2	 MOVE    FIGHT   MODE    BOARD  OPTION  SYSTEM
+70f1	UNITS   CREWS   STATS   TERRAIN         ORDERS
+7120	 SAVE   SOUND    BEEP           END TURN
+# map and lists
+7266	ARMD-01
+7271	ARMD-02
+727c	SDF Hangar
+7287	SDF Base
+7292	SDF Lab
+729d	VF-1
+72a6	Unmanned
+72af	Destroid
+72b8	New VF
+72c1	Turns
+72c8	Defend
+72cf	Sink
+72d6	leader
+72dd	Reach
+72e4	  goal
+72eb	WAR MAP
+7338	 Macross Kits
+7349	%s:
+7358	 Sqn
+7360	 Now in battle
+736f	No
+7376	 is being built
+7389	Not formed
+7394	Landing
+73a4	Developing
+73bc	Cannot launch!
+73cd	Cannot form it.
+73de	Already formed
+740e	 Sqn
+7413	Sp Ar Ev Sc Co Squad
+7428	Unit                 (size)
+752f	  Ready
+7539	Done
+7540	Moved
+7547	Fired
+758a	 Sqn
+758f	 No.Squad     Unit  Lev Stat HP
+7617	idle
+765e	Weapons
+7678	  Weapon Rng. Pow. Acc. Ammo
+76bc	Out of ammo!
+76cf	Not possible in this form!
+7878	x
+788a	 was killed!
+789d	 bailed out safely!
+# battle report: "%s:" followed by one or two of these pieces
+78e1	No help
+78ea	
+78f1	Attacks
+78fa	alone
+7901	Outflanked
+790c	
+7911	Surrounded
+791c	
+7921	Supported
+792c	
+7931	Support
+793a	fire
+7941	Full cover
+794c	Barrage
+7955	Def.
+795a	Atk.
+795f	Raid
+7964	%s:
+# orders of the enemy leaders
+79a2	 Boddole Zer
+79bd	 Cmdr. Britai
+79cf	 "
+79d2	Break into the Macross!"
+79eb	Scout the enemy forces!"
+7a04	Wear down the enemy!"
+7a1d	Damaged craft, go back!"
+7a36	Go back and resupply!"
+7a52	"D-De culture......"
+7a6d	"Good. Break through!"
+7a88	"Break through their lines!"
+7ac0	Zentradi Forces
+7b36	"Send in reinforcements!"
+# changing disks
+7b86	Please put disk 3 in drive B.
+7ba5	Please put disk 1 in drive B.
+7bc4	Please put disk 2 in drive B.
+7be3	Then click the mouse.
+7e8d	Put disk[%1d] in drive B
+7ea9	and press [Space].
+# strategy screen
+7eee	Durability
+7ef9	Production
+7f04	Culture
+7f0f	Technology
+7f90	Make
+7f95	Not enough production.
+7fb4	 Form
+7fba	Not enough production.
+7fdb	New Squads
+7fe6	End Planning
+7ff5	%s up
+7ffe	Fund
+8003	Not enough production.
+801e	No more than 20% up at once.
+# new equipment
+804d	Add-ons
+8056	Super Pack
+8067	Close AA
+8072	Phalanx
+807f	Add-ons
+8088	Strike Pack
+809b	Next Ghost
+80aa	Phantom
+80b5	Wide AA
+80c0	Maverick
+80cd	Anti-Ship
+80d8	Stampede Pack
+80ed	New Main
+80f8	VF-X4 Prototype
+8109	Prototype
+8114	Star Crusader
+812f	 is complete!
+8200	Swap Packs
+820b	Kits
+8220	Not enough VF-1 kits.

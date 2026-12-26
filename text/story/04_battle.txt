@@ -1,0 +1,577 @@
+# Scenes in battle. Box: 24 letters x 3 lines, longer texts go on in a second box by themselves.
+=SC0200
+1 The Macross is moving.
+2 Huh? So we can go back to Earth? Really?
+3 Y-yes, really.
+4 Skull and Apollo Squadrons, please launch.
+5 What are you thinking? This isn't a game!
+6 I know how to fly a Valkyrie now. I just shot down two of them.
+7 ...Is that true?
+8 Well, yes, he did... But sir...!
+9 All right, then. Come with us.
+10 Yes!
+11 Leader! That's against regulations!
+12 He's a volunteer. You, what's your name?
+13 Kei Izuchi, sir.
+14 Good. If you die, the military owes you nothing!
+15 Brown Squadron, launch!
+=SC0201
+1 Our losses have passed one half.
+2 No choice. Withdraw. We need a new plan.
+3 Bridge! Open the hatch of R32!
+4 This is the bridge. What is it, Major Ijuin?
+5 One of us is badly hit. He won't make it to the ARMD.
+6 Understood. Opening the bulkhead.
+7 Did you hear something? Over there.
+8 Yeah. The bulkhead's opening! We're saved. Let's go!
+9 ...Aww. I wanted to stay here a little longer.
+10 Huh?
+11 Kei, the civilian block is close by. Go home from here.
+12 What? But...
+13 The tour is over. Off you go.
+14 Leader, you mean to cover this up, don't you?
+15 Something's coming! Hikaru! I'm scared!
+16 Hey, it's one of our Valkyries. It's okay.
+17 This is goodbye. Thanks for your help.
+18 I'm going to enlist right away.
+19 Hm? Who's there? Civilians?
+20 Oh! It's Lynn Minmay!
+21 Ichijyo, Skull Squadron. This is the singer, Lynn Minmay.
+22 Nice to meet you.
+23 W-well, the pleasure's all mine...
+24 Ichijyo, what kept you here so long? Roy was looking for you.
+=SC0202
+1 They're fighting!
+2 Is that what those lights are?
+3 ...I bet Roy's out there fighting, too...
+4 Will they come here, too?
+5 D-don't worry. We have an air defense squadron.
+6 Formation B1. Line abreast, firing mode.
+7 Line... abreast!
+8 Oh? So you really did learn to fly.
+9 ......
+10 Still not happy?
+11 "A weak ally is worse than a strong enemy," they say.
+12 There'll be more pilots like him. We're running short of people.
+=SC0300
+1 This is Brown Squadron. Standing by.
+2 We have a rookie. I'm changing positions and formation.
+3 The orders come from here!
+4 Just think of it as training. Don't rush ahead.
+5 Try not to trip, Izuchi.
+6 ......
+7 Sorry I'm late!
+8 At last. How was your date with the "family"? Hm?
+9 Huh? What?
+10 Why, you! With our very own Minmay!
+11 Skipper! You have got to do right by her!
+12 H-hold on! I didn't do anything!
+13 You didn't? And you call yourself a man!? Idiot!
+14 Roy...!
+15 Skull Squadron! Please launch, now!
+16 See, she's mad, and she's worse than a demon! Skulls, launch!
+17 What did you say!?
+18 He's right.
+19 That idiot...! Hey, Roy! Get going!
+=SC0301
+1 Skull 1 here. Enemy ship destroyed.
+2 Please return at once.
+3 Hey, now. Not much charm there!
+4 I was born this way. It's not easy to fix!
+=SC0400
+1 Defold complete, sir.
+2 Hmph. I heard we're behind schedule. All because of one ship?
+3 It seems Kamjin has arrived.
+4 Kamjin, get to work at once. Capture the enemy ship.
+5 Capture it? Hah! What for?
+6 That's an order. And no fire from your ships.
+7 Enemy fleet dead ahead!
+8 A new fleet... Can we go around it?
+9 Yes, sir.
+10 Launch the fighters on standby, too.
+=SC0401
+1 Tch! Who'd have thought they'd fight like this!
+2 Everyone, pull back!
+3 The enemy seems to be pulling back.
+4 I see...
+5 Captain, no smoking on the bridge!
+6 Why don't they attack all at once?
+7 Who knows. I'd rather not think about it.
+=SC0402
+1 Now! Let's go, boys!
+2 Enemy fighters coming out from behind the asteroids!
+3 Skull, Brown, Apollo! New enemies are heading for the ship!
+4 Damn! Back to defend her, quick!
+5 They're tough today, huh?
+6 Quit whining. Let's go!
+=SC0500
+1 Listen up! This time we win if our ship survives!
+2 Trap them in that giant planet, even if it kills you!
+3 A large object is drifting on the same orbit.
+4 Could that be the cause of all this?
+5 Have it checked, quickly!
+6 Delta 1 to Skull 1. Please check the object at these coordinates!
+=SC0501
+1 The enemy is about to fire its main gun!
+2 Tch! We almost had them!
+3 Course confirmed. Auto-tracking engaged!
+4 Main gun standing by.
+5 Fire!
+6 Damn iiiit! All units... pull back!
+=SC0502
+1 Leader! Enemy ship!
+2 Kakizaki, what's wrong?
+3 My booster took a hit just now...
+4 Skull 11 here. My wingman's in trouble. Send a replacement.
+5 Is it that bad? If not, please go on with the search.
+6 Skipper, I'm fine, really...
+7 You keep quiet!
+8 In space, even a little trouble can get you killed!
+9 Big words. Who do you think you are?
+10 All you do is give orders. We're risking our lives out here!
+11 Stop it, both of you! Ichijyo is right. Send a replacement.
+12 Yes, sir...
+13 And you, Hikaru! You went too far. That's insubordination!
+14 Yes, sir.
+=SC0600
+1 Sorry I'm late! Huh? Where's Roy?
+2 Hey, everybody! Sorry I'm late!
+3 Oh. So you, too, huh?
+4 What do you mean, "too"? I just went to eat!
+5 So did I, Roy.
+6 Is that so! Hahahaha!
+7 Skull Squadron! Please launch, now!
+8 There are only a few of them! Intercept at once!
+9 Boy, is she mad.
+10 Well, most of us were out "eating".
+11 Let's make up for it!
+12 All units! There's noise, so monitors off once you see the enemy!
+13 Monitors?
+14 Ah, I get it.
+=SC0601
+1 Got them all! Heading home!
+2 ...So, is the noise gone, Roy?
+3 And so, the winner is... Lynn Minmay!
+4 Haha, she did it!
+5 No surprise there.
+6 Oh, well. So she couldn't beat Minmay.
+7 Captain Global is here to present the prize!
+8 Congratulations.
+9 Thank you very much!
+10 Ah.
+11 Ah!
+12 AH!
+13 AAAH! Captain!
+=SC0602
+1 The swimsuit round is next.
+2 Yack! What is this!
+3 Wh-what are these pictures?
+4 Is that the enemy's battle armor?
+5 Enemy sighted! Range 8000!
+6 Just when it was getting good!
+7 Let's make this quick!
+8 Yack! The enemy!
+=SC0700
+1 What did I do to deserve this?
+2 So we get to be your escort, Lieutenant Hayase.
+3 Well, shall we get going?
+4 Let's see what your boys can do.
+5 Huh? You're the ones from the other day...!
+6 Oh, the pilot who was with Lynn Minmay!
+7 Must be fate. Nice to meet you.
+8 With ladies along, this mission's a treat! Eh, Leader?
+9 Shut up.
+10 Special recon team, Skull and Brown, now launching.
+11 Be careful. Your target is the enemy ship's engines.
+=SC0701
+1 AAAAH!!
+2 Damn! They've got Lieutenant Hayase! Max, Kakizaki, come on!
+3 Lieutenant Ichijyo! Forget me and return to the Macross!
+4 Giichi! Report this to the Macross!
+5 I will! You'd better come back!
+6 Leader! They can't do it alone! Let us go, too!
+7 That's an order, Izuchi!
+8 We've lost contact...
+9 Yes, sir. The others say an enemy ship captured them...
+10 Lieutenant Hayase, too...
+11 Captain... What about a rescue team...?
+12 How are the Micronian samples?
+13 We put male and female in one room. They keep fighting.
+14 It is written: men and women together too long bring disaster.
+15 Disaster... Perhaps so...
+16 Why did they split us up from the lieutenant?
+17 Who knows. Maybe there's a reason for it.
+18 You're my escort? How did you ever make platoon leader!
+19 Because you went on such a crazy recon mission!
+=SC0800
+1 Our first big battleship. Hit it hard and blow a hole in it!
+2 Roger!
+3 Wh-what is it now!
+4 Enemy ship, sir. The Micronians' ship!
+5 Impossible...!
+6 Send out the battle pods! Fight back!
+7 Lord Britai's ship seems to be in chaos...
+8 Heh. What a nuisance!
+9 Max! You're all right!
+10 Leader, our Valkyries are over there!
+11 Great! That's all we need!
+12 Let's hurry!
+=SC0801
+1 Giichi!
+2 Hey, Roy. So you made it out.
+3 I owe you one.
+4 This is a "strike team". As if I'd come to rescue the likes of you!
+5 Leader! Enemy attack!
+6 What!
+7 GAAAAH!
+8 Heh heh heh, you're not getting away, Micronians!
+9 ROYYY!
+10 Roy, I'm coming!
+11 Stay back! Hikaru...! Run!
+12 Tch! Damned Micronian!
+13 Hey, Hikaru... Give Claudia my love, okay......
+14 ROYYYY!
+15 No! Don't let his death be for nothing!
+16 How can you say that!
+=SC0900
+1 I'm on my way!
+2 Be careful. You might get captured again.
+3 It seems the Macross has landed.
+4 Good. Begin the operation! Start the gravity mines!
+5 Let's go, boys! Time for some payback!
+6 Enemies! Range only 6000!
+7 What! A trap! Emergency lift-off! We can't fight on the ground!
+8 We're... not lifting off!
+9 Gravity control is working normally.
+10 Don't tell me it's a trap, like at Jupiter...!
+11 Find out, at once! All fighters, launch!
+=SC0901
+1 Detonator set. Reactor goes critical in five minutes.
+2 Riber...
+3 What? That one... is stronger than I am?
+4 So the enemy has someone that good...!
+5 Captain Hayase!
+6 Lieutenant Ichijyo? What are you doing here!?
+7 I came to save you! Hold on tight, quick!
+8 This was the base of my first love. Let me stay here, too...
+9 You idiot!
+10 ...!
+11 Do you know how many of my men died to get here!
+12 I... I...
+13 There's no time! Hurry!
+14 Oh! Let me go!
+15 Skull 1 here. Rescue complete. Returning to ship!
+16 Riber...
+17 ...?
+=SC0902
+1 Delta 1 to Skull 1.
+2 This is Skull 1.
+3 Please rescue Captain Hayase. She's somewhere in the Mars base.
+4 What! But the enemy's between us and the base...
+5 That's why I'm asking you. Good luck.
+6 Roger...
+7 You and Captain Hayase sure are tied by fate.
+8 Leader! Here they come!!
+9 What? This close?
+10 UWAAAH...!!
+11 Kakizaki! KAKIZAKI!!
+12 Hmph. A mere Micronian. No match for me!
+=SC0903
+1 There's metal 3000 m underground. That seems to be the cause.
+2 3000 meters... We can't touch it.
+3 There is just one way.
+4 I... blow up the base?
+5 If the base's reactor blows, it should destroy the machine below.
+6 Understood...
+=SC1000
+1 Enemy fighters. Range 15,000. ...Where's the captain?
+2 Out, at the live broadcast. How many of them?
+3 Fewer than usual, it seems.
+4 Shall we send the standby squadrons?
+5 Yes, please.
+6 On standby are... Skull and Apollo.
+7 Please launch.
+8 Roger. So Max leads his own squadron from today.
+9 Shall we bet dinner on the score?
+10 Against your squadron? You're on!
+11 Launch, right now!
+12 I liked her better a moment ago...
+13 Beware of the blue one. He gave even me trouble.
+14 Yes, ma'am!
+=SC1001
+1 Looks like I win the bet, Lieutenant Ichijyo.
+2 Not until we've counted!
+3 Delta 1 to Skull 1! Where is your report!?
+4 Yes, yes. Mission over. Returning to ship!
+5 Roger!
+6 Does that boy worry you so much?
+7 ...Of course not! Don't be silly!
+8 Can't you be honest with yourself, Misa?
+9 The infiltration seems to have worked.
+10 Let us wait for reports. We may learn something interesting.
+=SC1100
+1 ...A message from Lord Boddole Zer.
+2 "Use the last resort. Wipe out the Macross and all its crew."
+3 Did you send his lordship those records?
+4 Yes, sir.
+5 ...So be it. All ships, prepare to attack! Destroy the Macross!
+6 The enemy fleet is moving!
+7 No way! At a time like this?
+8 Sound the alarm, quick!
+9 Hmm... An attack!
+10 Scramble, at once!
+11 Max! This is your big day! Stay here!
+12 You know I can't do that.
+13 Take me with you.
+14 Milia...
+15 Please. I won't be a burden to you.
+16 Good grief. What a wedding!
+=SC1101
+1 A fleet this big, and they're barely attacking... Why?
+2 Curses! Stop the attack and regroup!
+3 B-but then the Macross will escape us...
+4 There is no other way. It's better than destroying ourselves!
+5 We made it...
+6 I can't believe it. There were so many of them.
+7 Milia, are you all right?
+8 I am fine.
+=SC1102
+1 Did you hear? They're going to destroy the Macross!
+2 I won't do it! I hear it's full of things we've never known!
+3 You'd disobey orders? They'll incinerate you!
+4 Could you kill Minmay!?
+5 W-well, I...!
+6 What is this!? I'm ready to launch and my troops don't show up!
+7 Th-they say they don't want to break the Macross...
+8 Whaaat...! Don't you mess with meee!!
+9 GWAAH!
+10 What is going on? What's all this uproar!
+11 We can't reach the other ships, either!
+=SC1200
+1 S-sir! A fleet of aliens! It's enormous!
+2 Damn! What is the Macross doing!
+3 You can't reach Britai 7018!?
+4 No, my lord.
+5 Tainted by culture. No matter! Let the vanguard attack alone!
+6 That seems to be the vanguard of the main fleet.
+7 Let us show Lord Boddole Zer how we fight.
+8 How many are there?
+9 ...More than usual. That's all I can say.
+10 Maybe I'd rather not have known.
+=SC1201
+1 The vanguard's losses are growing. They are withdrawing.
+2 ...So I, Golg Boddole Zer, must go myself after all.
+3 Skull 1 to Delta 1. The enemy has fallen back.
+4 Delta 1, roger. Well done.
+5 Your relief is coming. Please get some rest.
+6 Huh?
+7 What's gotten into you, Misa?
+8 N-nothing. I'm the same as always, aren't I?
+9 Is the Macross unharmed?
+10 We held out. But next time, who knows...
+=SC1300
+1 S-sir! A fleet of aliens! It's enormous!
+2 Damn! What is the Macross doing!
+3 You can't reach Britai 7018!?
+4 No, my lord. He says he's putting down a riot.
+5 No matter! Let the vanguard attack alone!
+6 That seems to be the vanguard of the main fleet. What about us?
+7 As I told them. We take no part in this battle.
+8 Nor do we join the Earth side?
+9 ......
+10 How many are there?
+11 ...More than usual. That's all I can say.
+12 Maybe I'd rather not have known.
+=SC1301
+1 The vanguard's losses are growing. They are withdrawing.
+2 ...So I, Golg Boddole Zer, must go myself after all.
+3 Skull 1 to Delta 1. The enemy has fallen back.
+4 Delta 1, roger. Well done.
+5 Your relief is coming. Please get some rest.
+6 Huh?
+7 What's gotten into you, Misa?
+8 N-nothing. I'm the same as always, aren't I?
+=SC1309
+1 The vanguard's losses are growing. They are withdrawing.
+2 ...So I, Golg Boddole Zer, must go myself after all.
+3 Skull 1 to Delta 1. The enemy has fallen back.
+4 Delta 1, roger. Well done.
+5 Your relief is coming. Please get some rest.
+6 Huh?
+7 What's gotten into you, Misa?
+8 N-nothing. I'm the same as always, aren't I?
+9 They got us pretty bad.
+10 Major, I have a request...
+11 ...?
+12 That machine in combat testing. Will you let me fly it?
+13 If this goes on, we'll all......
+14 ...All right. I'll square it with headquarters.
+15 Ngh! Ugh...!
+16 What happened? What's all the commotion?
+17 I hear the new prototype crashed.
+18 Prototype?
+=SC1400
+1 S-sir! A fleet of aliens! It's enormous!
+2 Damn! What is the Macross doing!
+3 Lord Boddole Zer. We have been expecting you.
+4 Britai 7018, what is the situation?
+5 The enemy's "culture" has thrown our fleet into chaos.
+6 And so we hoped your lordship's fleet would destroy them.
+7 Hmph, a single ship. To destroy it, my vanguard will do.
+8 How many are there?
+9 ...More than usual. That's all I can say.
+10 Maybe I'd rather not have known.
+=SC1401
+1 The vanguard's losses are growing. They are withdrawing.
+2 Those who have culture are hard to kill.
+3 ...So I, Golg Boddole Zer, must go myself after all.
+4 Skull 1 to Delta 1. The enemy has fallen back.
+5 Delta 1, roger. Well done.
+6 Your relief is coming. Please get some rest.
+7 Huh?
+8 What's gotten into you, Misa?
+9 N-nothing. I'm the same as always, aren't I?
+10 Good grief. Can we survive the next attack...
+=SC1500
+1 Minmay! On air in seven minutes. Get ready, quick!
+2 Yes, Kaifun! I'll be right there!
+3 Skull 1, stand by for launch.
+4 How's the battle going?
+5 It'll get better. Thanks to Minmay.
+=SC1501
+1 This is Skull 1. Entering the core of the enemy fortress now!
+=SC1502
+1 What!?
+2 What is this?
+3 Ohhhh...
+4 !!
+5 It's Minmay's song...
+6 Let's go, Max.
+7 Okay!
+8 Nice song... Let's charge at Boddole, too!
+9 Huh? But, boss...!
+10 Fool! I'm Kamjin the Ally Killer, remember!
+11 The enemy has stopped moving! Now we attack!
+12 Our target is the enemy flagship!
+13 Here we gooo!!
+14 To all who hear the song of Lynn Minmay...
+15 We have one enemy only. Defeat Golg Boddole Zer! Win back culture!
+16 Nrrrgh... Curse you, Britai!
+=SC1503
+1 All guns, fire!
+2 Fire!
+=SC1600
+1 The main gun's bypass is damaged! We can't fire it!
+2 My God...
+3 Skull 1 to Delta 1. Skull Squadron, launching now!
+4 Delta 1, roger. ...I'm sorry, Hikaru...
+5 Don't worry about it. How's the battle going?
+6 There's still hope. Don't let their mobile weapons get in!
+7 Gina, sing for everyone out there, just like always.
+8 Y-yes. ...Where's Kei? I mean, Lieutenant Izuchi?
+9 He's about to launch. Shall I tell him something?
+10 ...No. He promised me he'd come back...
+11 Delta 1 to Brown 1 on the catapult. Stand by for launch.
+12 Brown 1 here, roger. Take care of Gina, please.
+13 On air in three minutes!
+14 Skull 1 to Delta 1. How's the plan going?
+15 Still setting up. Please hold the line!
+=SC1601
+1 This is Skull 1. Entering the core of the enemy fortress now!
+=SC1602
+1 Delta 1 to Skull 1. The operation begins!
+2 Roger!
+3 Is that... Gina?
+4 What!?
+5 What is this?
+6 Ohhhh...
+7 A song...
+8 It's Gina's song... Let's go, Milia!
+9 Understood!
+10 The enemy has stopped! Now we attack! Target: the flagship!
+11 Here we gooo!!
+12 Nrrrgh... Is this the power of the Protoculture...!?
+13 Lord Boddole Zer's ship seems to be in chaos!
+14 Just as I thought...
+=SC1603
+1 Block E is hit! Sealing off block E!
+2 Captain...!
+3 ......
+=SC1604
+1 How strange... I feel I heard this song, long, long ago...
+2 I believe... the genes of our ancestors remember it.
+3 Across more than 500,000 cycles... it is being awakened.
+4 Culture is coming back to us!
+=SC1605
+1 Enemy fleet coming in to starboard!
+2 So some of them can still move after all...!
+3 Adoclas Fleet to Macross. We will cover your ship.
+4 Cover us!?
+5 We cannot lose the culture of the Protoculture.
+6 ......!
+7 W-we are grateful!
+8 To all who hear the song of the Macross...
+9 We have one enemy only. Defeat Golg Boddole Zer! Win back culture!
+10 Nrrrgh...
+11 ......!
+12 Keep on playing! Bridge, what is it! Is something wrong!?
+13 Gina! Sing!
+14 Y-yes!
+15 All guns, fire!
+16 Fire!
+=SC1700
+1 Skull Squadron, launching now!
+2 Roger. Hikaru, your plan has been approved.
+3 Thank you, Misa.
+4 We'll start right away. Till then, keep their mobile weapons out!
+5 Skull 1, roger!
+6 Delta 1 to Brown 1 on the catapult. Stand by for launch.
+7 Ready when you are!
+8 Try to break through as soon as they're in confusion.
+9 Roger.
+10 Watch me, Dee! I'm going to tame this thing!
+=SC1701
+1 Lieutenant Ichijyo...! The way is open! The rest... is yours...!
+2 Izuchi! Damn it!
+=SC1702
+1 The main gun's bypass is damaged!
+2 My God...
+=SC1703
+1 This could be our last mission.
+2 I don't mind. As long as I am with you, Max.
+=SC1704
+1 Decks 5 and 8 are out of action.
+2 Is the "Crusader" all right?
+3 It's still flying.
+4 Skull 1 to Delta 1. What about the plan?
+5 Still setting up. Please hold the line!
+6 What's wrong, Minmay?
+7 A concert... now, with the Earth and all of us in danger...
+8 Everyone's scared. This will help them forget.
+9 Okay...
+10 And you seem to be fine, Gina.
+11 Yes.
+12 Do your best, both of you, just like always.
+=SC1705
+1 What!?
+2 Ugh...? What...?
+3 It's that song. It seems to have slipped into our channels.
+4 Tell all forces to switch their channels.
+5 Minmay...
+6 Do you hear it, Max?
+7 Yeah, it's Minmay's song.
+8 What is this? What has happened?
+9 Is this the power of the Protoculture...!?
+=SC1706
+1 ...Lord Boddole Zer's own escort fleet is in confusion...
+2 We have our hands full with our own fleet.
+3 But, sir...
+4 It's the truth. It can't be helped.
+5 Block E is hit! Sealing off block E!
+6 Captain...!
+7 ......
+=SC1707
+1 Reactor output is falling.
+2 Gravity control is down!
+3 Not yet? Is their flagship still not destroyed!
+4 Reaction engine wrecked. Cutting it loose.
