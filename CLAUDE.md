@@ -27,5 +27,5 @@ has solved (invisible DOSBox-X, mouse, picture format, glossary, wording). Read 
 unpack.py (first! disks -> disk images and work/ja) · extract.py (scene texts -> work/script.tsv) · trial.py (trial disk: English in the first scenes) ·
 **build.py (makes work/en1.img to en4.img from text/)** ·
 story.py, tables.py, pictures.py, installer.py (parts of the build: scenes, program and names, pictures, disk 4) · fat.py, img.py (disk and picture formats) · exe.py (our changes to MAC.EXE) ·
-symbols.py (names and listings of the program) · emu.py (invisible runs, clicks, screenshots) · tourdisk.py, alltexts.py, sheet.py (test disks, contact sheets) ·
+symbols.py (names and listings of the program) · emu.py (invisible runs, clicks, screenshots) · play.py (copy to play by hand: work/play/Play en.bat) · tourdisk.py, alltexts.py, sheet.py (test disks, contact sheets) ·
 dosbox-x.conf (settings that run the game) · game.py (paths). The English is in text/ (story/*.txt, program.tsv, data.tsv, names.tsv, staff.txt).

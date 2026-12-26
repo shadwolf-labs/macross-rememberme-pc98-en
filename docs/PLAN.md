@@ -12,6 +12,7 @@
 
 ## Decided by the user
 Names as in Macross: Eternal Love Song where they overlap (original Macross names).
+Repo name: macross-rememberme-pc98-en (2026-12-26; not created yet).
 
 ## For the user to decide (recommendation first)
-1. Repo name: macross-rememberme-pc98-en.
+(nothing open)
