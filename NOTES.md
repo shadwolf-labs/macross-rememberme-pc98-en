@@ -5,7 +5,7 @@
 All Japanese [proved]. The zip one folder up labelled "EN" holds exactly the same disk images as the zips here. No English translation turned up online.
 
 ## Disks
-- 1 = boot disk with the program (MAC.EXE), scenes (MCS/), faces and music; 2 = pictures and maps; 3 = more scene pictures; 4 = hard disk installer (DATA.A is packed).
+- 1 = boot disk with the program (MAC.EXE), scenes (MCS/), faces and music; 2 = pictures and maps; 3 = more scene pictures; 4 = system set-up and music demo.
   All sectors and files read without errors. Disk 1 starts MS-DOS 5 and has a few left-over .BAK files, so it is probably not a pristine copy [likely]; harmless.
 - Runs in DOSBox-X from the floppy images, no PC-98 ROMs needed [proved]: opening, title, menu.
   `dosbox-x -conf tools/dosbox-x.conf -c "imgmount a work/disk1.img -t floppy" -c "imgmount b work/disk2.img -t floppy" -c "boot a:"`
@@ -46,10 +46,24 @@ All Japanese [proved]. The zip one folder up labelled "EN" holds exactly the sam
 ## Other texts
 - MAC.EXE: roughly a hundred messages and menu texts (many menus are English already), including a long hidden joke text by a programmer dated Oct 27th, 1988.
 - MAC.DAT (units and weapons), PILOT.DAT (pilots), FS01-17.DAT (maps: squads, half-width katakana names), STA (staff list): all plain text.
-- DT01/DT02.DAT are save files [likely].
+- DT01/DT02.DAT are the two saved games [proved].
 - Strategy screen: 耐久度, 生産力, 文化, 技術 are drawn into the picture; 戦略モード終了 etc. are texts in MAC.EXE [seen].
 - Pictures: .IMG, run-length [open: format]. Which hold Japanese: [open]. The title logo is Japanese plus "MACROSS / Remember me".
 - The opening has Zentradi lines with a Japanese translation in brackets under them: keep the Zentradi, translate the brackets.
 
-## Not tested
-Playing a battle, saving, sound, production and formation on the strategy screen, room left on disk 1 for longer English files.
+## Added while finishing (2026-12-25)
+- **.IMG** [proved: 320 files re-encode identically]: 3 words (screen position, width-1 in bytes, height-1), 4 planes (blue, red, green, bright), column by column from the top, each byte
+  XORed with the one before; 0 + count (or 0,0,word) = repeat. tools/img.py. A taller "Remember me" picture made the copy routine _gp run out of memory: keep picture sizes.
+- Japanese was only in STA.IMG, MOP.IMG (disk 2) and MAG5/GR18.IMG (disk 3, copyright notice, shown after the staff list).
+- Battle box: 22 letters x 3 lines (the 23rd touches the frame), corrects the 24 above.
+- Names in data files are read up to a blank, so blanks inside names are byte A0h. Squad names: 6 letters, a longer one runs into the next.
+- Commander's lines: start with a blank before the quote mark; the first column is not erased by the game.
+- Which battle ends how (_end_1): goal type EBAD: 1 = hold out until turn EC72 is over, 2 = flagship DFBA gone, 3 = Skull (DF92/E14F) reaches ABD6/ABD7. Lost: DF91 Macross, DF92 Skull,
+  DF93 Brown = 0. Chapter counter EBEC. Endings: chapters 15/16/17 -> scenes 18/19/20; disk 3 is asked for there.
+- After 11: chapter 12 plus one for each limit the counter 662E is under (C8h, 96h). After 13: under AFh -> 17, AFh to E0h -> 16, from E1h -> 15. After 12 -> 15, after 14 -> 17.
+- SC01xx = battle scenes of chapter 1 (used). S01xx without the C = left-overs.
+- MAC.EXE texts 6538h and 6AF6h follow pointer bytes and are easy to miss when listing texts.
+- Disk 4 = system set-up (INST.EXE copies COMMAND.COM) and a music demo (OUT.EXE, DATA.A), not a hard disk installer of the game as first thought. Its two FATs already differ in the original.
+- Test helpers: tools/tourdisk.py (test disk that plays the campaign by itself from any chapter), tools/alltexts.py (all scenes in a row), emu.py steps watch, tour, tap, hold.
+  Fast-forward: CONF="cpu|turbo=true;cpu|cycles=fixed 90000"; use tap instead of click then. Jumping to a chapter in a new game leaves the squads unloaded (a divide error followed once).
+  The emulator's swap-disk key does not arrive on the hidden desktop [open].
