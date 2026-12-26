@@ -3,7 +3,7 @@
   python -X utf8 tools/emu.py NAME start IMAGE      start the computer from copies of the disks: IMAGE (disk 1, e.g. work/disk1.img, work/trial.img) in drive A, disk 2 (English one
                                                     if IMAGE is en1.img) in drive B; stays running: start it in the background. Copies: captures/runs/NAME; "start same" goes on with them (saves!)
   python -X utf8 tools/emu.py NAME do STEP [STEP ...]   steps for the running game
-Steps: wait:S | shot:NAME | every:S:N:NAME (N pictures, S seconds apart) | watch:S:NAME:X0:Y0:X1:Y1[:HEX] (film up to S seconds, one picture per text; ends when byte HEX changes) | click[:X:Y] | rclick[:X:Y] | move:X:Y | hold:S (right button down: the game skips its pauses) | peek:HEX:N, poke:HEX:HEXBYTES (data segment) | stop
+Steps: wait:S | shot:NAME | every:S:N:NAME (N pictures, S seconds apart) | watch:S:NAME:X0:Y0:X1:Y1[:HEX] (film up to S seconds, one picture per text; ends when byte HEX changes) | click[:X:Y] | tap[:X:Y] (short click, for fast-forward runs: a long one counts as several) | rclick[:X:Y] | move:X:Y | swap (disk 2 <-> disk 3 in drive B) | tour:S:NAME:DT (S seconds: a picture of every screen that stands still, then a click) | hold:S (right button down: the game skips its pauses) | peek:HEX:N, poke:HEX:HEXBYTES (data segment) | stop
 Pictures: captures/runs/NAME/*.png.
 DOSBox-X passes the mouse on only while it holds the real one, which must not happen here. So the first mouse step rewrites the game's own "ask the mouse driver"
 routine (_mouse_get) in the running copy's memory: it then answers with our position and buttons. The game's files are not touched; the arrow on the screen does not move.
@@ -35,13 +35,14 @@ class Emu:
     def __init__(self, name, image):
         self.out = os.path.join(RUNS, name); os.makedirs(self.out, exist_ok=True); a, b = (os.path.join(self.out, f'drive_{x}.img') for x in 'ab')
         self.en = False
-        if image != 'same': shutil.copyfile(image, a); shutil.copyfile(os.path.join(game.WORK, 'en2.img' if os.path.basename(image).startswith('en') else 'disk2.img'), b); self.en = os.path.basename(image).startswith('en')
-        conf = {k: dict(v) for k, v in CONF.items()}; conf['dosbox']['captures'] = self.out
+        if image != 'same': shutil.copyfile(image, a); shutil.copyfile(os.path.join(game.WORK, os.environ.get('DISK2', 'en2.img') if os.path.basename(image).startswith('en') else 'disk2.img'), b); self.en = os.path.basename(image).startswith('en')
+        conf = {k: dict(v) for k, v in CONF.items()}; conf['dosbox']['captures'] = self.out; conf['sdl']['mapperfile'] = os.path.join(self.out, 'keys.map'); b3 = os.path.join(self.out, 'drive_b3.img'); shutil.copyfile(os.path.join(game.WORK, 'disk3.img'), b3)
         for x in filter(None, os.environ.get('CONF', '').split(';')): s, _, kv = x.partition('|'); k, _, v = kv.partition('='); conf.setdefault(s, {})[k] = v
         c = os.path.join(self.out, 'run.conf')
         with open(c, 'w') as f:
             for s, kv in conf.items(): f.write(f'[{s}]\n' + ''.join(f'{k}={v}\n' for k, v in kv.items()))
-            f.write(f'[autoexec]\n@echo off\nimgmount a "{a}" -t floppy\nimgmount b "{b}" -t floppy\nboot a:\n')
+            f.write(f'[autoexec]\n@echo off\nimgmount a "{a}" -t floppy\nimgmount b "{b}" "{b3}" -t floppy\nboot a:\n')
+        with open(os.path.join(self.out, 'keys.map'), 'w') as f: f.write('hand_swapimg "key 290"\n')           # F9 = next disk in the drives
         self.p = hd.HiddenProcess([os.path.join(EMU, 'dosbox-x.exe'), '-conf', c, '-log-file', os.path.join(self.out, 'dosbox.log')], cwd=self.out)
         self.h = k32.OpenProcess(0x1F0FFF, False, self.p.pid); self.hwnd = None; self.ram = None; self.xy = (320, 200)
         end = time.time() + 20
@@ -115,10 +116,19 @@ class Emu:
         elif k == 'every':
             for i in range(int(v[1])): self.shot(f'{v[2]}_{i:02d}'); time.sleep(float(v[0]))
         elif k == 'watch': assert self.find(); say = self.watch(float(v[0]), v[1], tuple(map(int, v[2:6])), int(v[6], 16) if len(v) > 6 else 0)
-        elif k in ('move', 'click', 'rclick'):
+        elif k in ('move', 'click', 'rclick', 'tap'):
             if v: self.xy = int(v[0]), int(v[1])
             self.mouse()
-            if k != 'move': time.sleep(.1); self.mouse(2 if k == 'rclick' else 1); time.sleep(.15); self.mouse(); time.sleep(.2)
+            if k != 'move': time.sleep(.1); self.mouse(2 if k == 'rclick' else 1); time.sleep(.02 if k == 'tap' else .15); self.mouse(); time.sleep(.2)
+        elif k == 'swap': self.post(0x100, 0x78, 0x430001); time.sleep(.1); self.post(0x101, 0x78, 0xC0430001)
+        elif k == 'tour':
+            end = time.time() + float(v[0]); n = same = 0; old = None; i = None
+            while time.time() < end and self.p.poll() is None:
+                i = self.grab(); b = i.tobytes(); same = same + 1 if b == old else 0; old = b
+                if same == 1: i.save(os.path.join(self.out, f'{v[1]}_{n:03d}.png')); n += 1
+                if same >= 4: self.step('tap:320:200'); same = -4
+                time.sleep(float(v[2]))
+            say = f'{n} pictures'
         elif k == 'hold': self.mouse(2); time.sleep(float(v[0])); self.mouse()
         elif k == 'peek': assert self.find(); say = self.read(self.prog + DS + int(v[0], 16), int(v[1])).hex(' ')
         elif k == 'poke': assert self.find(); self.write(self.prog + DS + int(v[0], 16), bytes.fromhex(v[1]))
