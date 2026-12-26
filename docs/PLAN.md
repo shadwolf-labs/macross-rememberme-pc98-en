@@ -1,0 +1,17 @@
+# Plan
+| # | Milestone | State |
+|---|---|---|
+| 0 | Text format, extractor, first English in the running game | done 2026-12-25 |
+| 1 | Fix the junk characters of half-width text in MAC.EXE | done 2026-12-25 (tools/exe.py) |
+| 2 | Build tool: English files back onto the disk images (files grow: allocate space properly) | to do |
+| 3 | Emulator set-up taken over from the lead project; title, first scenes, **one whole battle**, save and load, sound | started: emulator, title, first scenes done; battle, save, sound to do |
+| 4 | Remaining texts: MAC.EXE, MAC.DAT, PILOT.DAT, FS files, STA; .IMG picture decoder and packer | to do |
+| 5 | Translate opening, chapter introductions, story scenes, battle scenes | to do |
+| 6 | Play to every ending | to do |
+| 7 | User review, then patch, README, release (only when the user says so); test in Neko Project 21/W too | to do |
+
+## Decided by the user
+Names as in Macross: Eternal Love Song where they overlap (original Macross names).
+
+## For the user to decide (recommendation first)
+1. Repo name: macross-rememberme-pc98-en.

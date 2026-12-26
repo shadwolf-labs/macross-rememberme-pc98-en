@@ -1,0 +1,10 @@
+*.zip
+*.fdd
+*.img
+*.hdi
+work/
+captures/
+*.ROM
+*.rom
+xdelta3.exe
+__pycache__/
