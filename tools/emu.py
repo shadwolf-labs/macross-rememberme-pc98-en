@@ -36,7 +36,7 @@ class Emu:
         self.out = os.path.join(RUNS, name); os.makedirs(self.out, exist_ok=True); a, b = (os.path.join(self.out, f'drive_{x}.img') for x in 'ab')
         self.en = False
         if image != 'same': shutil.copyfile(image, a); shutil.copyfile(os.path.join(game.WORK, os.environ.get('DISK2', 'en2.img') if os.path.basename(image).startswith('en') else 'disk2.img'), b); self.en = os.path.basename(image).startswith('en')
-        conf = {k: dict(v) for k, v in CONF.items()}; conf['dosbox']['captures'] = self.out; conf['sdl']['mapperfile'] = os.path.join(self.out, 'keys.map'); b3 = os.path.join(self.out, 'drive_b3.img'); shutil.copyfile(os.path.join(game.WORK, 'disk3.img'), b3)
+        conf = {k: dict(v) for k, v in CONF.items()}; conf['dosbox']['captures'] = self.out; conf['sdl']['mapperfile'] = os.path.join(self.out, 'keys.map'); b3 = os.path.join(self.out, 'drive_b3.img'); shutil.copyfile(os.path.join(game.WORK, 'en3.img' if os.path.basename(image).startswith('en') else 'disk3.img'), b3)
         for x in filter(None, os.environ.get('CONF', '').split(';')): s, _, kv = x.partition('|'); k, _, v = kv.partition('='); conf.setdefault(s, {})[k] = v
         c = os.path.join(self.out, 'run.conf')
         with open(c, 'w') as f:
