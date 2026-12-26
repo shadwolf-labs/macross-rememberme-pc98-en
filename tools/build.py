@@ -1,10 +1,10 @@
 """Builds the English disk images: work/en1.img ... (only disks that change). Checks: every file reads back as written, all other files are unchanged."""
 import os
-import exe, fat, game, story, tables, unpack
+import exe, fat, game, pictures, story, tables, unpack
 def ja(p): return open(os.path.join(game.WORK, 'ja', p), 'rb').read()
 def files():
     """{disk: {path: bytes}}"""
-    one = {'MCS/' + n: d for n, d in story.build().items()}; one['MAC.EXE'] = exe.patch(tables.program(ja('1/MAC.EXE'))); one.update(tables.build(ja)); return {1: one}
+    one = {'MCS/' + n: d for n, d in story.build().items()}; one['MAC.EXE'] = exe.patch(tables.program(ja('1/MAC.EXE'))); one.update(tables.build(ja)); return {1: one, 2: pictures.build(ja)}
 if __name__ == '__main__':
     for k, new in files().items():
         img = open(os.path.join(game.WORK, f'disk{k}.img'), 'rb').read(); d = fat.Disk(img)

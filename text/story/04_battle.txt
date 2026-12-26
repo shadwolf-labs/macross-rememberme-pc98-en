@@ -1,4 +1,50 @@
 # Scenes in battle. Box: 24 letters x 3 lines, longer texts go on in a second box by themselves.
+=SC0100
+1 Delta 1 to ARMD-01. All Valkyrie squadrons, stand by for launch.
+2 All right. Skull Squadron, launch!
+3 Vermilion Platoon, roger! Let's go, Max!
+4 Roger!
+5 No worries. You've got me with you! Gahahaha!
+6 Oh, brother... Is he serious?
+7 To all leaders: your target has passed point E. Stand by, class 1 weapons.
+8 You! Don't touch the instruments! Sit still!
+9 That's easy to say, but the enemy...!
+10 Just drift and you'll be picked up! Civilians, do as you're told!
+=SC0101
+1 Bridge! Skull 11 just left us. Seen him?
+2 He ran off alone and got mixed up with the escort!
+3 Sealing off block R32.
+4 Whoa! Oh, no! Minmay!
+5 Kaifun! Kaifun!
+6 Yatt?
+7 EEEEK!
+8 Take that!
+9 GWAAH!
+10 Gravity control system 11 is damaged!
+11 Subsystem down!
+12 EEEEK! I'm f-falling!
+13 Ah, aaah! Look out!
+14 Enemy ship moving to course 107.
+15 Course confirmed. Tracking engaged. Main gun standing by.
+16 All right, fire!
+=SC0102
+1 Enemy ship behind the planet! All Valkyrie squadrons, intercept!
+2 What? So these guys were just decoys?
+3 All planes, back to the Macross!
+4 Captain! The enemy has broken in!
+5 Men and women in the same place!
+6 Why, you!
+7 GWAH!
+8 Bridge to Skull 11. Your job is their mother ship!
+9 They've broken in! I can't just stand by!
+10 Leave it to the defense team!
+11 I'm taking out the enemy aboard! Over and out!
+12 Hey! Ichijyo! That's an order! ...Honestly!
+13 Never mind. Fire the main gun.
+14 Energy bypass failure! Repairs will take time...
+15 What!?
+16 It seems they've found our main force.
+17 Hm. As planned, search the enemy ship!
 =SC0200
 1 The Macross is moving.
 2 Huh? So we can go back to Earth? Really?

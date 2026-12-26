@@ -57,8 +57,8 @@
 6c7e	 Sqn
 6c83	On board
 6c8c	 New
-6c97	Launching:
-6ca2	Go!
+6c97	Launch:
+6ca2	 Go!
 6cac	Warning: a unit is at the launch spot.
 6cd3	Search mode:
 6ce0	Foes
@@ -199,8 +199,6 @@
 7ba5	Please put disk 1 in drive B.
 7bc4	Please put disk 2 in drive B.
 7be3	Then click the mouse.
-7e8d	Put disk[%1d] in drive B
-7ea9	and press [Space].
 # strategy screen
 7eee	Durability
 7ef9	Production

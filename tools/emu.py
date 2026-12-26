@@ -1,13 +1,13 @@
 """Invisible runs of the private DOSBox-X copy (captures/dosbox-x) on a hidden desktop, without sound output. After the lead project's emu.py.
 
-  python -X utf8 tools/emu.py NAME start IMAGE      start the computer from copies of the disks: IMAGE (disk 1, e.g. work/disk1.img, work/trial.img) in drive A, work/disk2.img
-                                                    in drive B; stays running: start it in the background. Copies: captures/runs/NAME; "start same" goes on with them (saves!)
+  python -X utf8 tools/emu.py NAME start IMAGE      start the computer from copies of the disks: IMAGE (disk 1, e.g. work/disk1.img, work/trial.img) in drive A, disk 2 (English one
+                                                    if IMAGE is en1.img) in drive B; stays running: start it in the background. Copies: captures/runs/NAME; "start same" goes on with them (saves!)
   python -X utf8 tools/emu.py NAME do STEP [STEP ...]   steps for the running game
-Steps: wait:S | shot:NAME | every:S:N:NAME (N pictures, S seconds apart) | click[:X:Y] | rclick[:X:Y] | move:X:Y | peek:HEX:N, poke:HEX:HEXBYTES (data segment) | stop
+Steps: wait:S | shot:NAME | every:S:N:NAME (N pictures, S seconds apart) | watch:S:NAME:X0:Y0:X1:Y1[:HEX] (film up to S seconds, one picture per text; ends when byte HEX changes) | click[:X:Y] | rclick[:X:Y] | move:X:Y | peek:HEX:N, poke:HEX:HEXBYTES (data segment) | stop
 Pictures: captures/runs/NAME/*.png.
 DOSBox-X passes the mouse on only while it holds the real one, which must not happen here. So the first mouse step rewrites the game's own "ask the mouse driver"
 routine (_mouse_get) in the running copy's memory: it then answers with our position and buttons. The game's files are not touched; the arrow on the screen does not move.
-Environment for start: CONF="section|key=value;..." adds settings; IDLE=seconds without a step after which the run closes itself (900).
+Environment for start: CONF="section|key=value;..." adds settings; CONF="cpu|turbo=true" = fast-forward. IDLE=seconds without a step after which the run closes itself (900).
 Never start it under "timeout": that kills only this script and leaves the emulator running."""
 import ctypes, ctypes.wintypes as wt, json, os, shutil, struct, sys, time
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -34,7 +34,8 @@ class BIH(ctypes.Structure):
 class Emu:
     def __init__(self, name, image):
         self.out = os.path.join(RUNS, name); os.makedirs(self.out, exist_ok=True); a, b = (os.path.join(self.out, f'drive_{x}.img') for x in 'ab')
-        if image != 'same': shutil.copyfile(image, a); shutil.copyfile(os.path.join(game.WORK, 'disk2.img'), b)
+        self.en = False
+        if image != 'same': shutil.copyfile(image, a); shutil.copyfile(os.path.join(game.WORK, 'en2.img' if os.path.basename(image).startswith('en') else 'disk2.img'), b); self.en = os.path.basename(image).startswith('en')
         conf = {k: dict(v) for k, v in CONF.items()}; conf['dosbox']['captures'] = self.out
         for x in filter(None, os.environ.get('CONF', '').split(';')): s, _, kv = x.partition('|'); k, _, v = kv.partition('='); conf.setdefault(s, {})[k] = v
         c = os.path.join(self.out, 'run.conf')
@@ -80,20 +81,40 @@ class Emu:
         """_mouse_get 0A28:023C: xor ax / or cs:[E7] / je / mov ax,3 / int 33 -> mov cx,x / mov dx,y / mov bx,buttons"""
         assert self.find(), 'the game is not running'; self.write(self.prog + 0xa280 + 0x23c, struct.pack('<BHBHBH', 0xb9, self.xy[0], 0xba, self.xy[1], 0xbb, buttons) + b'\x90' * 6)
     def post(self, m, w=0, l=0): hd.on_desktop(lambda: user32.PostMessageW(self.hwnd, m, w, wt.LPARAM(l)))
-    def shot(self, name):
+    def shot(self, name): self.grab().save(os.path.join(self.out, name + '.png'))
+    def grab(self):
         def grab():
             h = self.hwnd; r = wt.RECT(); user32.GetClientRect(h, ctypes.byref(r)); w, t = r.right, r.bottom
             dc = ctypes.c_void_p(user32.GetDC(h)); m = ctypes.c_void_p(gdi32.CreateCompatibleDC(dc)); b = ctypes.c_void_p(gdi32.CreateCompatibleBitmap(dc, w, t))
             o = ctypes.c_void_p(gdi32.SelectObject(m, b)); user32.PrintWindow(h, m, 3); buf = ctypes.create_string_buffer(w * t * 4)
             gdi32.SelectObject(m, o); gdi32.GetDIBits(m, b, 0, t, buf, ctypes.byref(BIH(40, w, -t, 1, 32)), 0)
             gdi32.DeleteObject(b); gdi32.DeleteDC(m); user32.ReleaseDC(h, dc); return w, t, buf.raw
-        w, t, d = hd.on_desktop(grab); im = Image.frombuffer('RGB', (w, t), d, 'raw', 'BGRX', 0, 1); im.save(os.path.join(self.out, name + '.png'))
+        w, t, d = hd.on_desktop(grab); return Image.frombuffer('RGB', (w, t), d, 'raw', 'BGRX', 0, 1)
+    def watch(self, sec, name, box, until):
+        """films the area for some seconds and keeps the fullest picture of every text (when its white dots suddenly get fewer, the text was finished) -> sheets NAME_1.png ...
+        until: ends early when the byte at this address of the data segment has changed"""
+        end = time.time() + sec; best = None; top = 0; keep = []; first = until and self.read(self.prog + DS + until, 1)
+        while time.time() < end and self.p.poll() is None and not (until and self.read(self.prog + DS + until, 1) != first):
+            i = self.grab().crop(box); h = i.convert('L').point(lambda v: 255 if v >= 250 else 0).histogram()[255]
+            if h < top * .8 - 3:
+                if top > 60: keep.append(best)
+                top = 0
+            if h > top: best, top = i, h
+            time.sleep(.004)
+        if top > 60: keep.append(best)
+        w, h = box[2] - box[0] + 4, box[3] - box[1] + 4; c = max(1, 1280 // w); r = 1200 // h
+        for k in range(0, len(keep), c * r):
+            q = keep[k:k + c * r]; s = Image.new('RGB', (w * c, h * -(-len(q) // c)), (90, 0, 90))
+            for j, i in enumerate(q): s.paste(i, (j % c * w, j // c * h))
+            s.save(os.path.join(self.out, f'{name}_{k // (c * r) + 1}.png'))
+        return f'{len(keep)} texts'
     def step(self, st):
         k, *v = st.split(':'); say = ''
         if k == 'wait': time.sleep(float(v[0]))
         elif k == 'shot': self.shot(v[0])
         elif k == 'every':
             for i in range(int(v[1])): self.shot(f'{v[2]}_{i:02d}'); time.sleep(float(v[0]))
+        elif k == 'watch': assert self.find(); say = self.watch(float(v[0]), v[1], tuple(map(int, v[2:6])), int(v[6], 16) if len(v) > 6 else 0)
         elif k in ('move', 'click', 'rclick'):
             if v: self.xy = int(v[0]), int(v[1])
             self.mouse()

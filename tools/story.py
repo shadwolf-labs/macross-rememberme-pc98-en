@@ -48,7 +48,7 @@ def build():
     for name, en in read().items():
         if name.startswith('TT'): out[name] = ('\r\n'.join(intro(name, en[1])) + '\r\n').encode('ascii')
         else: out[name], c = scene(name, en, nm); cuts += c
-    want = {n for n in os.listdir(MCS) if not n.endswith('.BAK') and n[:4] != 'S010'}
-    if want - set(out): print('not translated yet:', *sorted(want - set(out)))
+    left = {n for n in os.listdir(MCS) if not n.endswith('.BAK') and n not in out and re.search(rb'[\x80-\xff]', open(os.path.join(MCS, n), 'rb').read())}
+    assert left == {'S0100', 'S0101', 'S0102'}, left                          # these three are never used by the game (old versions of SC0100...)
     print(len(out), 'scene files,', cuts, 'speeches go on in a second box'); return out
 if __name__ == '__main__': build()
