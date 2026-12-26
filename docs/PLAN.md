@@ -8,11 +8,11 @@
 | 4 | Remaining texts: MAC.EXE, MAC.DAT, PILOT.DAT, FS files, STA; .IMG picture decoder and packer | done 2026-12-25 |
 | 5 | Translate opening, chapter introductions, story scenes, battle scenes | done 2026-12-25, second reading done |
 | 6 | Play to every ending | all three endings seen with **forced** wins; a real play-through is still to do |
-| 7 | User review, then patch, README, release (only when the user says so); test in Neko Project 21/W too | waiting for the user |
+| 7 | User review, then patch, README, release (only when the user says so); test in Neko Project 21/W too | v1.0 published 2026-12-26 on the user's word |
 
 ## Decided by the user
 Names as in Macross: Eternal Love Song where they overlap (original Macross names).
-Repo name: macross-rememberme-pc98-en (2026-12-26; not created yet).
+Repo name: macross-rememberme-pc98-en (2026-12-26).
 
 ## For the user to decide (recommendation first)
 (nothing open)

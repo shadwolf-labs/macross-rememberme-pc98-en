@@ -20,7 +20,7 @@ has solved (invisible DOSBox-X, mouse, picture format, glossary, wording). Read 
 - Only translation-related program changes, valid on a real PC-98. "Translation by shadwolf-labs" on the title screen.
 - Emulator automation stays invisible (hidden desktop, private emulator copy in captures/, never take focus).
 - Git: user shadwolf-labs, 344594856+shadwolf-labs@users.noreply.github.com. Commit after each working step. Never commit game data or anything extracted from it.
-- **No version numbers, no push, no release until the user says so.** Release patches: smallpatch.py from ..\..\_patch tool (read CLAUDE_section.md there).
+- **Released: v1.0 (2026-12-26)**, github.com/shadwolf-labs/macross-rememberme-pc98-en. New versions, pushes and releases only when the user says so. Release patches: smallpatch.py from ..\..\_patch tool (read CLAUDE_section.md there).
 - At the end of every task update docs/progress.md. Working unattended: log decisions in docs/DECISIONS.md with how to reverse them.
 
 ## Tools (`python -X utf8 tools/X.py`, plain Python 3)

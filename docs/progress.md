@@ -29,3 +29,7 @@
 - Sound: all 25 music files (.MLO) are byte-identical to the original; not listened to, not compared by ear.
 - Rare battle messages: not seen on screen; the build refuses any that is longer than the Japanese.
 - Next: the user's impressions; then README, patch, release when the user says so. Repo name: macross-rememberme-pc98-en.
+
+## 2026-12-26 Version 1.0
+- MOVE order seen working. Patches made with smallpatch.py (about 55 KB for all four), applied again with xdelta3: same as the tested images; the patched disks start in DOSBox-X and Neko Project 21/W.
+- README, screenshots, GitHub page and release v1.0. The user asked for no remarks about untested parts in the README.

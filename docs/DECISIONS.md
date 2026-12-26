@@ -14,3 +14,4 @@
 - 2026-12-25: ship numbers follow the original even where it disagrees with itself (4.8 million in the story, 6 million in the introductions). Reverse: text/story.
 - 2026-12-25: names inside the two saved games on disk 1 are English too. Saves made with the Japanese disks keep Japanese squad names [likely, not tried]. Reverse: tools/tables.py.
 - 2026-12-25: S0100, S0101, S0102 (old versions no routine loads) stay Japanese.
+- 2026-12-26: the patches turn the .fdd originals into plain .hdm images (.fdd is read by few emulators; the English disks were built and tested as plain images). Reverse: write .fdd files and make new patches.
